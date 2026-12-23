@@ -4,7 +4,7 @@
   const sem = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'], feriados = ['25/12', '01/01'];
   const nomes = ['domingo', 'segunda', 'terça', 'quarta', 'quinta', 'sexta', 'sábado'];
   const dois = n => String(n).padStart(2, '0'), falada = h => h.replace(/^0/, '').replace(':00', 'h').replace(':', 'h'), reais = n => 'R$\u00a0' + n, dias = [];
-  for (let i = 1; dias.length < 5 && i < 20; i++) {
+  for (let i = new Date().getHours() < 18 ? 1 : 2; dias.length < 5 && i < 20; i++) {
     const d = new Date(); d.setHours(12, 0, 0, 0); d.setDate(d.getDate() + i);
     const dm = dois(d.getDate()) + '/' + dois(d.getMonth() + 1);
     if (!C.fecha.includes(d.getDay()) && !feriados.includes(dm)) dias.push([dm, sem[d.getDay()], d.getDay() === 6, nomes[d.getDay()]]);
@@ -34,7 +34,7 @@
   const erro = t => { $('erro').textContent = t; $('nome').setAttribute('aria-invalid', !!t); };
   const mudou = () => { s.ok = null; $('chat').classList.remove('novo'); $('chat').setAttribute('aria-live', 'off'); conversa(); };
   $('f').addEventListener('click', e => {
-    const t = e.target.closest('button[data-v]'); if (!t) return;
+    const t = e.target.closest('button[data-v]'); if (!t || s[t.parentNode.dataset.k] === t.dataset.v) return;
     const k = t.parentNode.dataset.k, antes = s.hora; s[k] = t.dataset.v;
     if (k === 'dia' && !horas().some(h => h[0] === s.hora && !h[1])) s.hora = livre();
     $('trocou').textContent = k === 'dia' && s.hora !== antes ? `${antes} não está livre nesse dia. Selecionamos ${s.hora}.` : '';
@@ -46,7 +46,7 @@
     e.preventDefault();
     if (!s.nome.trim()) { erro('Escreva o seu nome para continuar.'); $('nome').focus(); return; }
     s.ok = pedido(); $('chat').setAttribute('aria-live', 'polite'); $('chat').classList.add('novo');
-    conversa(s.ok); $('nome').blur(); $('chat').parentNode.scrollIntoView({ block: 'start' });
+    conversa(s.ok); $('chat').tabIndex = -1; $('chat').focus({ preventScroll: true }); $('chat').parentNode.scrollIntoView({ block: 'start' });
   });
   const lista = $('lista');
   if (lista) lista.innerHTML = C.servicos.map(x => `<article><h3>${x.nome}</h3><p>${x.desc}</p><span class="tempo">${x.tempo}</span>${x.preco ? `<b class="preco">${reais(x.preco)}</b>` : ''}</article>`).join('');
