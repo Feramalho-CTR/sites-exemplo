@@ -24,7 +24,7 @@
 @font-face{font-family:'Barlow';font-weight:600;font-display:swap;src:url(../fontes/barlow-600.woff2) format('woff2')}
 @font-face{font-family:'Barlow';font-weight:700;font-display:swap;src:url(../fontes/barlow-700.woff2) format('woff2')}
 :root{--a:#b3261e;--a-txt:#fff;--ink:#17110f;--b:#17110f;--b-txt:#fff;--btn:#b3261e;--btn-txt:#fff;--sel:#17110f;--sel-txt:#fff;--linha:#dcd5d2;--campo:#f7f4f3;--borda:#7a6f6b;--suave:#5d5350;--erro:#b3261e;--foco:#17110f;--tit:Bevan;--txt:Barlow;--raio:4px}
-.hero .btn{background:#fff;color:#17110f}
+.hero .btn{background:#fff;color:#17110f}.arte{padding-bottom:44px}
 @media(min-width:641px){.hero .in{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}}
 @media(max-width:640px){.marca{font-size:18px}}
 #precos{background:var(--b);color:var(--b-txt)}
@@ -53,8 +53,8 @@
   <defs><pattern id="lis" width="60" height="60" patternUnits="userSpaceOnUse" patternTransform="rotate(-38)"><rect width="60" height="60" fill="#fff"/><rect width="60" height="20" fill="#b3261e"/><rect y="30" width="60" height="16" fill="#1d3f8f"/></pattern>
   <linearGradient id="cr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8f9499"/><stop offset=".35" stop-color="#f3f5f6"/><stop offset="1" stop-color="#7b8085"/></linearGradient>
   <linearGradient id="br" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".0"/><stop offset=".25" stop-color="#fff" stop-opacity=".55"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#17110f" stop-opacity=".35"/></linearGradient></defs>
-  <circle cx="230" cy="236" r="190" fill="#8f1a14"/>
-  <g><rect x="414" y="86" width="64" height="250" fill="url(#lis)"/><rect x="414" y="86" width="64" height="250" fill="url(#br)"/>
+  <rect x="50" y="40" width="336" height="388" rx="6" fill="#8f1a14"/>
+  <g><rect x="414" y="86" width="64" height="250" fill="url(#lis)"/><rect x="414" y="86" width="64" height="250" fill="url(#br)" stroke="#fff" stroke-width="4"/>
   <rect x="402" y="62" width="88" height="28" rx="5" fill="url(#cr)"/><circle cx="446" cy="42" r="24" fill="url(#cr)"/><rect x="402" y="332" width="88" height="28" rx="5" fill="url(#cr)"/><path d="M412 360h68l-14 26h-40z" fill="url(#cr)"/></g>
   <rect x="196" y="352" width="44" height="50" fill="url(#cr)"/><ellipse cx="218" cy="414" rx="104" ry="18" fill="url(#cr)"/><ellipse cx="218" cy="409" rx="104" ry="12" fill="#c9cdd0"/>
   <rect x="172" y="66" width="92" height="42" rx="14" fill="#2c2320"/><rect x="204" y="104" width="28" height="22" fill="url(#cr)"/>
@@ -64,11 +64,11 @@
   <rect x="96" y="214" width="26" height="100" rx="10" fill="url(#cr)"/><rect x="314" y="214" width="26" height="100" rx="10" fill="url(#cr)"/>
   <rect x="84" y="200" width="52" height="24" rx="12" fill="#17110f"/><rect x="300" y="200" width="52" height="24" rx="12" fill="#17110f"/>
   <path d="M150 314h136l-14 40H164z" fill="url(#cr)"/><rect x="142" y="372" width="152" height="14" rx="7" fill="#17110f"/>
-  <g transform="translate(62 92) rotate(-24)" fill="none" stroke="#fff" stroke-width="9"><circle cx="-16" cy="66" r="15"/><circle cx="18" cy="66" r="15"/><path d="M-9 52L22-34M11 52L-20-34" stroke-linecap="round"/></g>
+  <g transform="translate(74 104) rotate(-24)"><path d="M-12 56L18-44Q30-30 24-14L-3 58z" fill="#d5dadd"/><path d="M14 56L-16-44Q-28-30-22-14L5 58z" fill="#fff"/><g fill="none" stroke="#fff" stroke-width="8"><circle cx="-16" cy="70" r="15"/><circle cx="18" cy="70" r="15"/></g><circle cx="1" cy="26" r="4" fill="#8f1a14"/></g>
 </svg>
   <div class="notif" aria-hidden="true"><b>Barbearia Tramela <span>no WhatsApp</span></b>Fechado, Caio! Corte e barba com o Davi, sexta às 18h.</div></div>
 </div></section>
-<section class="band" id="precos"><div class="in"><h2>Tabela da casa</h2><div id="lista"></div><p class="nota">Preços de exemplo. No site do cliente entram os valores dele.</p></div></section>
+<section class="band" id="precos"><div class="in"><h2>Tabela da casa</h2><div id="lista"></div><p class="nota">Preços de exemplo. No seu site entram os seus valores.</p></div></section>
 <section class="band" id="agendar"><div class="in">
   <h2>Marque o seu horário</h2>
   <div class="duo">
@@ -82,13 +82,13 @@
     </form>
     <div>
       <div class="fone"><header>Barbearia Tramela<small>Atendimento automático</small></header><div class="chat" id="chat" aria-live="off"></div></div>
-      <p class="nota">Conversa simulada: nada é enviado de verdade nesta demonstração.</p>
+      <p class="nota">Conversa simulada: nada é enviado. A resposta e o lembrete automáticos são um serviço opcional.</p>
     </div>
   </div>
 </div></section>
 <section class="band" id="onde"><div class="in par">
   <div><h2>Horário e endereço</h2><dl><div><dt>Terça a sexta</dt><dd>9h às 20h</dd></div><div><dt>Sábado</dt><dd>8h às 17h</dd></div><div><dt>Domingo e segunda</dt><dd>Fechado</dd></div><div><dt>Endereço</dt><dd>Rua de exemplo, 100, Joinville</dd></div></dl></div>
-  <div><h2>Bom saber</h2><ul><li>Chegou uns minutos antes? A casa tem espera com café.</li><li>Atrasou mais de 10 minutos? Avise pelo WhatsApp.</li><li>Criança também tem horário marcado.</li><li>Precisa remarcar? Responda ao lembrete.</li></ul></div>
+  <div><h2>Bom saber</h2><ul><li>Chegou uns minutos antes? A casa tem espera com café.</li><li>Vai atrasar mais de 10 minutos? Avise pelo WhatsApp.</li><li>Criança também tem horário marcado.</li><li>Precisa remarcar? Responda ao lembrete.</li></ul></div>
 </div></section>
 
 <section class="band" id="quero"><div class="in">
@@ -110,7 +110,7 @@ window.SITE = {
   ],
   escolha: { padrao: 'davi', opcoes: [['davi', 'Davi', 'corte e barba'], ['rui', 'Rui', 'corte infantil'], ['livre', 'Tanto faz', 'quem estiver livre']] },
   conversa: o => {
-    const com = o.escolha[0] === 'livre' ? 'com quem estiver livre' : 'com o ' + o.escolha[1];
+    const com = o.escolha[0] === 'livre' ? 'com o barbeiro que estiver livre' : 'com o ' + o.escolha[1];
     return { pedido: `Opa! Quero marcar ${o.serv.nome.toLowerCase()} ${com}, ${o.quando}. É para ${o.nome}.`, confirmacao: `Fechado, ${o.nome}! ${o.serv.nome} ${com}, ${o.quando}. Fica ${o.valor}.`, lembrete: `${o.nome}, seu horário é amanhã às ${o.hora}. Responda 1 para confirmar ou 2 para remarcar.`, fim: 'Confirmado. Até amanhã!' };
   }
 };

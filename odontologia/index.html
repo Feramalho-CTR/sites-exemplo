@@ -24,7 +24,7 @@
 @font-face{font-family:'Nunito Sans';font-weight:600;font-display:swap;src:url(../fontes/nunito-sans-600.woff2) format('woff2')}
 @font-face{font-family:'Nunito Sans';font-weight:700;font-display:swap;src:url(../fontes/nunito-sans-700.woff2) format('woff2')}
 :root{--a:#1a56d6;--a-txt:#fff;--ink:#071c40;--b:#ffc2c7;--b-txt:#071c40;--btn:#1a56d6;--btn-txt:#fff;--sel:#1a56d6;--sel-txt:#fff;--linha:#cfdcf5;--campo:#f3f7ff;--borda:#5c74a3;--suave:#45587d;--erro:#b3202c;--foco:#071c40;--tit:Quicksand;--txt:'Nunito Sans';--peso:700;--raio:16px}
-.hero .btn{background:#fff;color:#0c3b9c}
+.hero .btn{background:#fff;color:#0c3b9c}.arte{padding-bottom:44px}
 #passos{background:var(--b)}
 #passos ol{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,48px)}
 #passos li{display:grid;gap:8px;align-content:start}#passos svg{width:84px;height:84px}
@@ -75,7 +75,7 @@
     </form>
     <div>
       <div class="fone"><header>Clínica Marfim<small>Atendimento automático</small></header><div class="chat" id="chat" aria-live="off"></div></div>
-      <p class="nota">Conversa simulada: nada é enviado de verdade nesta demonstração.</p>
+      <p class="nota">Conversa simulada: nada é enviado. A resposta e o lembrete automáticos são um serviço opcional.</p>
     </div>
   </div>
 </div></section>
@@ -86,10 +86,10 @@
 </ol></div></section>
 <section class="band" id="trat"><div class="in"><h2>Tratamentos</h2><ul>
   <li><b>Limpeza e prevenção</b>Para manter tudo em dia</li><li><b>Restauração</b>Para dentes com cárie ou fratura</li><li><b>Aparelho ortodôntico</b>Fixo ou alinhador, conforme o caso</li><li><b>Implante e prótese</b>Para repor dentes perdidos</li><li><b>Tratamento de canal</b>Para salvar o dente sempre que possível</li><li><b>Odontopediatria</b>Para a primeira visita das crianças</li>
-</ul><p class="rt">No site do cliente entram aqui o nome e o CRO da clínica e do responsável técnico. Por orientação dos conselhos, esta página não destaca preços nem promete resultados.</p></div></section>
+</ul><p class="rt">No seu site entram aqui o nome e o CRO da clínica e do responsável técnico, como pede o Código de Ética Odontológica. Esta página não mostra preços nem promete resultados.</p></div></section>
 <section class="band" id="onde"><div class="in par">
   <div><h2>Horário e endereço</h2><dl><div><dt>Segunda a sexta</dt><dd>8h às 19h</dd></div><div><dt>Sábado</dt><dd>8h às 12h</dd></div><div><dt>Domingo</dt><dd>Fechado</dd></div><div><dt>Endereço</dt><dd>Rua de exemplo, 100, Joinville</dd></div></dl></div>
-  <div><h2>Antes de vir</h2><ul><li>Traga documento e a carteirinha do convênio, se tiver.</li><li>Leve exames ou radiografias recentes.</li><li>Conte ao dentista se usa algum remédio.</li><li>Precisa remarcar? Responda ao lembrete.</li></ul></div>
+  <div><h2>Antes de vir</h2><ul><li>Traga um documento e a carteirinha do convênio, se tiver.</li><li>Traga exames ou radiografias recentes.</li><li>Conte ao dentista se usa algum remédio.</li><li>Precisa remarcar? Responda ao lembrete.</li></ul></div>
 </div></section>
 
 <section class="band" id="quero"><div class="in">
@@ -104,13 +104,13 @@ window.SITE = {
   fecha: [0], semana: ['08:00', '09:30', '11:00', '14:00', '15:30', '17:30'], sabado: ['08:00', '09:00', '10:30'],
   padrao: 'aval', semPreco: 'O valor é informado pela clínica.',
   servicos: [
-    { id: 'aval', nome: 'Avaliação', desc: '', tempo: '40 min' },
-    { id: 'limpa', nome: 'Limpeza', desc: '', tempo: '1 hora' },
-    { id: 'apar', nome: 'Aparelho', desc: '', tempo: '30 min' },
-    { id: 'ret', nome: 'Retorno', desc: '', tempo: '30 min' }
+    { id: 'aval', nome: 'Avaliação', tempo: '40 min', pede: 'uma avaliação', ok: 'Sua avaliação está marcada' },
+    { id: 'limpa', nome: 'Limpeza', tempo: '1 hora', pede: 'uma limpeza', ok: 'Sua limpeza está marcada' },
+    { id: 'apar', nome: 'Aparelho', tempo: '30 min', pede: 'uma consulta sobre aparelho', ok: 'Sua consulta sobre aparelho está marcada' },
+    { id: 'ret', nome: 'Retorno', tempo: '30 min', pede: 'o meu retorno', ok: 'Seu retorno está marcado' }
   ],
   escolha: { padrao: 'part', opcoes: [['part', 'Particular', ''], ['conv', 'Convênio', '']] },
-  conversa: o => ({ pedido: `Olá! Gostaria de marcar ${o.serv.nome.toLowerCase()} (${o.escolha[1].toLowerCase()}), ${o.quando}. Meu nome é ${o.nome}.`, confirmacao: `Olá, ${o.nome}! Seu horário está marcado: ${o.serv.nome.toLowerCase()}, ${o.quando}.${o.escolha[0] === 'conv' ? ' Traga a carteirinha do convênio.' : ''}`, lembrete: `Olá, ${o.nome}! Sua consulta é amanhã às ${o.hora}. Responda 1 para confirmar ou 2 para remarcar.`, fim: 'Confirmado. Até amanhã!' })
+  conversa: o => ({ pedido: `Olá! Gostaria de marcar ${o.serv.pede} para ${o.quando}${o.escolha[0] === 'conv' ? ', pelo convênio' : ''}. Meu nome é ${o.nome}.`, confirmacao: `Olá, ${o.nome}! ${o.serv.ok} para ${o.quando}.${o.escolha[0] === 'conv' ? ' Traga a carteirinha do convênio.' : ''}`, lembrete: `Olá, ${o.nome}! Sua consulta é amanhã às ${o.hora}. Responda 1 para confirmar ou 2 para remarcar.`, fim: 'Confirmado. Até amanhã!' })
 };
 </script>
 <script src="../base.js"></script>

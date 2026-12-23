@@ -79,11 +79,11 @@ input{border-radius:16px}
     </form>
     <div>
       <div class="fone"><header>Salão Açucena<small>Atendimento automático</small></header><div class="chat" id="chat" aria-live="off"></div></div>
-      <p class="nota">Conversa simulada: nada é enviado de verdade nesta demonstração.</p>
+      <p class="nota">Conversa simulada: nada é enviado. A resposta e o lembrete automáticos são um serviço opcional.</p>
     </div>
   </div>
 </div></section>
-<section class="band" id="servicos"><div class="in"><h2>Serviços e preços</h2><div id="lista"></div><p class="nota">Preços de exemplo. No site do cliente entram os valores dele.</p></div></section>
+<section class="band" id="servicos"><div class="in"><h2>Serviços e preços</h2><div id="lista"></div><p class="nota">Preços de exemplo. No seu site entram os seus valores.</p></div></section>
 <section class="band" id="onde"><div class="in par">
   <div><h2>Horário e endereço</h2><dl><div><dt>Terça a sexta</dt><dd>9h às 19h</dd></div><div><dt>Sábado</dt><dd>8h às 17h</dd></div><div><dt>Domingo e segunda</dt><dd>Fechado</dd></div><div><dt>Endereço</dt><dd>Rua de exemplo, 100, Joinville</dd></div></dl></div>
   <div><h2>Antes de vir</h2><ul><li>Para coloração, conte o que já passou no cabelo.</li><li>Traga uma foto do resultado que você imagina.</li><li>Para penteado de festa, marque também um teste.</li><li>Precisa remarcar? Responda ao lembrete.</li></ul></div>
@@ -108,7 +108,7 @@ window.SITE = {
   ],
   escolha: { padrao: 'lia', opcoes: [['lia', 'Lia', 'corte e escova'], ['rosa', 'Rosa', 'cor e química'], ['livre', 'Tanto faz', 'quem estiver livre']] },
   conversa: o => {
-    const com = o.escolha[0] === 'livre' ? 'com quem estiver livre' : 'com a ' + o.escolha[1];
+    const com = o.escolha[0] === 'livre' ? 'com a profissional que estiver livre' : 'com a ' + o.escolha[1];
     return { pedido: `Oi! Queria marcar ${o.serv.nome.toLowerCase()} ${com}, ${o.quando}. Meu nome é ${o.nome}.`, confirmacao: `Tudo certo, ${o.nome}! ${o.serv.nome} ${com}, ${o.quando}. O valor é ${o.valor}.`, lembrete: `Oi, ${o.nome}! Seu horário é amanhã às ${o.hora}. Responda 1 para confirmar ou 2 para remarcar.`, fim: 'Confirmado. Até amanhã!' };
   }
 };
