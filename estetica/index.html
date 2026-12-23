@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Site para clínica de estética com agendamento</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A cliente escolhe o cuidado, o dia e o horário, e o pedido chega pronto no WhatsApp. Demonstração.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#111111">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Site para clínica de estética com agendamento">
+<meta property="og:description" content="A cliente escolhe o cuidado, o dia e o horário, e o pedido chega pronto no WhatsApp. Demonstração.">
+<meta property="og:url" content="https://feramalho-ctr.github.io/sites-exemplo/estetica/">
+<meta property="og:image" content="https://feramalho-ctr.github.io/sites-exemplo/estetica/previa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23241338'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../base.css">
+<style>
+@font-face{font-family:'Marcellus';font-weight:400;font-display:swap;src:url(../fontes/marcellus-400.woff2) format('woff2')}
+@font-face{font-family:'Mulish';font-weight:400;font-display:swap;src:url(../fontes/mulish-400.woff2) format('woff2')}
+@font-face{font-family:'Mulish';font-weight:600;font-display:swap;src:url(../fontes/mulish-600.woff2) format('woff2')}
+@font-face{font-family:'Mulish';font-weight:700;font-display:swap;src:url(../fontes/mulish-700.woff2) format('woff2')}
+:root{--a:#cbb8f0;--a-txt:#241338;--ink:#241338;--b:#dff27a;--b-txt:#241338;--btn:#241338;--btn-txt:#fff;--sel:#241338;--sel-txt:#fff;--linha:#ddd3ee;--campo:#f8f5fd;--borda:#76679a;--suave:#574a70;--erro:#a8203f;--foco:#241338;--tit:Marcellus;--txt:Mulish;--raio:999px}
+input{border-radius:18px}.op button{border-radius:18px}
+h1{font-size:clamp(38px,6.4vw,60px)}
+@media(min-width:641px){.hero .in{grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr)}}
+#cuidados{background:var(--b)}
+#lista{display:grid;margin-top:22px}
+#lista article{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.6fr) 6em 5.4em;gap:4px 24px;align-items:baseline;padding:22px 0;border-top:2px solid #241338}
+#lista h3{font-size:clamp(23px,2.8vw,30px)}#lista .preco{font:400 28px/1 Marcellus,serif;text-align:right}#lista .tempo{font-weight:600}
+@media(max-width:760px){#lista article{grid-template-columns:minmax(0,1fr) auto}#lista p{grid-column:1/-1}#lista .tempo{grid-row:3}#lista .preco{grid-row:1;grid-column:2}}
+</style>
+</head>
+<body>
+<div class="aviso">Site de demonstração com dados de exemplo</div>
+<header class="topo"><div class="in">
+  <a class="marca" href="#inicio">Espaço Orvalho</a>
+  <nav><a href="#cuidados">Cuidados</a><a href="#onde">Onde fica</a></nav>
+</div></header>
+<main>
+<section class="hero" id="inicio"><div class="in">
+  <div class="txt">
+    <h1>Uma hora só sua, já reservada</h1>
+    <p>Escolha o cuidado e o horário em poucos toques. A confirmação chega no WhatsApp e, na véspera, você recebe um lembrete.</p>
+    <a class="btn" href="#agendar">Reservar horário</a>
+  </div>
+  <div class="arte"><svg viewBox="0 0 520 430" role="img" aria-label="Mulher relaxada, com toalha na cabeça e máscara facial">
+  <defs><linearGradient id="to" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#d9cff0"/></linearGradient><linearGradient id="pe" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a86a48"/><stop offset="1" stop-color="#8b5236"/></linearGradient><linearGradient id="ma" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eefaa6"/><stop offset="1" stop-color="#c9e052"/></linearGradient></defs>
+  <circle cx="264" cy="220" r="194" fill="#b49be6"/>
+  <path d="M96 118c-30-10-58 4-66 30 26 10 54 0 66-30zM86 176c-24-20-54-18-70 4 20 20 50 20 70-4zM420 84c10-30 38-44 64-34-2 28-32 46-64 34zM440 140c22-22 52-22 68-2-16 22-46 24-68 2z" fill="#6f55ad"/>
+  <path d="M222 306h84v44c0 28 40 34 84 48 20 6 28 18 30 32H108c2-14 10-26 30-32 44-14 84-20 84-48z" fill="url(#pe)"/><path d="M222 312c24 26 60 28 84 4v22c-24 20-60 18-84-4z" fill="#70402a"/>
+  <path d="M112 430c8-24 28-34 62-42 46 26 132 26 180 0 34 8 54 18 62 42z" fill="url(#to)"/>
+  <path d="M176 196c0-62 38-98 88-98s88 36 88 98c0 74-40 128-88 128s-88-54-88-128z" fill="url(#pe)"/>
+  <path d="M190 200c0-44 34-64 74-64s74 20 74 64c0 62-34 108-74 108s-74-46-74-108z" fill="url(#ma)"/><ellipse cx="264" cy="282" rx="37" ry="17" fill="#9c6143"/>
+  <ellipse cx="226" cy="200" rx="29" ry="20" fill="#9c6143"/><ellipse cx="302" cy="200" rx="29" ry="20" fill="#925a3c"/>
+  <path d="M206 200c12 11 28 11 40 0M282 200c12 11 28 11 40 0" fill="none" stroke="#2b160c" stroke-width="5" stroke-linecap="round"/>
+  <path d="M264 204c-2 18-8 28-6 34 2 5 10 5 14 2" fill="none" stroke="#a3b93a" stroke-width="4" stroke-linecap="round"/>
+  <path d="M238 278c10-7 18-7 26-3 8-4 16-4 26 3-8 13-18 17-26 17s-18-4-26-17z" fill="#8f2f45"/><path d="M238 278c18 7 34 7 52 0" stroke="#6b1f32" stroke-width="3" fill="none"/>
+  <path d="M168 168c-20-76 32-140 98-140 70 0 118 62 92 140-20-34-56-48-94-48s-74 14-96 48z" fill="url(#to)"/>
+  <path d="M176 142c40-40 122-52 176-12-8-48-44-84-88-88 38 20 44 52 26 66-40-14-88-4-114 34z" fill="#c2b2e6"/><path d="M262 40c36 14 52 42 34 66" fill="none" stroke="#a894d6" stroke-width="5" stroke-linecap="round"/>
+  <path d="M168 168c22-34 58-48 96-48s74 14 94 48" fill="none" stroke="#a894d6" stroke-width="6" stroke-linecap="round"/>
+  <g fill="#fff" opacity=".9"><path d="M404 250c12 16 18 26 18 36a18 18 0 0 1-36 0c0-10 6-20 18-36zM442 206c8 11 12 18 12 25a12 12 0 0 1-24 0c0-7 4-14 12-25zM108 262c9 12 14 20 14 28a14 14 0 0 1-28 0c0-8 5-16 14-28z"/></g>
+</svg>
+  <div class="notif" aria-hidden="true"><b>Espaço Orvalho <span>no WhatsApp</span></b>Reservado, Helena! Limpeza de pele, quinta às 15h.</div></div>
+</div></section>
+<section class="band" id="cuidados"><div class="in"><h2>Cuidados e valores</h2><div id="lista"></div><p class="nota">Preços de exemplo. No site da cliente entram os valores dela.</p></div></section>
+<section class="band" id="agendar"><div class="in">
+  <h2>Reserve o seu momento</h2>
+  <div class="duo">
+    <form id="f" novalidate>
+      <div><label class="t" for="nome">Seu nome</label><input id="nome" maxlength="30" autocomplete="off" value="Helena" required aria-describedby="erro"><p class="erro" id="erro" role="alert"></p></div>
+      <fieldset><legend>Cuidado</legend><div class="op" data-k="serv"></div></fieldset>
+      <fieldset><legend>Você já veio aqui?</legend><div class="op" data-k="escolha" data-c="2"></div></fieldset>
+      <fieldset><legend>Dia</legend><div class="op" data-k="dia"></div></fieldset>
+      <fieldset><legend>Horário</legend><div class="op" data-k="hora"></div><p class="nota" id="trocou" role="status"></p></fieldset>
+      <div class="fim"><span class="total" id="total"></span><button class="btn" type="submit">Confirmar agendamento</button></div>
+    </form>
+    <div>
+      <div class="fone"><header>Espaço Orvalho<small>Atendimento automático</small></header><div class="chat" id="chat" aria-live="off"></div></div>
+      <p class="nota">Conversa simulada: nada é enviado de verdade nesta demonstração.</p>
+    </div>
+  </div>
+</div></section>
+<section class="band" id="onde"><div class="in par">
+  <div><h2>Horário e endereço</h2><dl><div><dt>Segunda a sexta</dt><dd>9h às 20h</dd></div><div><dt>Sábado</dt><dd>9h às 13h</dd></div><div><dt>Domingo</dt><dd>Fechado</dd></div><div><dt>Endereço</dt><dd>Rua de exemplo, 100, Joinville</dd></div></dl></div>
+  <div><h2>Na primeira visita</h2><ul><li>Chegue 10 minutos antes para uma conversa rápida.</li><li>Conte se usa ácido ou algum tratamento na pele.</li><li>Venha sem maquiagem, se puder.</li><li>Precisa remarcar? Responda ao lembrete.</li></ul></div>
+</div></section>
+
+<section class="band" id="quero"><div class="in">
+  <h2>Quer um site assim para o seu espaço?</h2>
+  <p>Entram o seu nome, as suas cores, os seus serviços e os seus preços. O pedido chega pronto no seu WhatsApp. A resposta e o lembrete automáticos são um serviço opcional.</p>
+  <p><b>Para começar, responda à mensagem do Felipe no WhatsApp.</b></p>
+</div></section>
+</main>
+<footer><div class="in"><span>Espaço Orvalho é uma marca fictícia.</span><span>Demonstração feita por Felipe, da FR Tech, em Joinville.</span></div></footer>
+<script>
+window.SITE = {
+  fecha: [0], semana: ['09:00', '10:30', '13:30', '15:00', '17:00', '18:30'], sabado: ['09:00', '10:30', '12:00'],
+  padrao: 'pele', semPreco: '',
+  servicos: [
+    { id: 'pele', nome: 'Limpeza de pele', desc: 'Higienização, extração e máscara calmante', tempo: '1h15', preco: 140 },
+    { id: 'drena', nome: 'Drenagem linfática', desc: 'Movimentos leves, no seu ritmo', tempo: '1 hora', preco: 120 },
+    { id: 'massa', nome: 'Massagem relaxante', desc: 'Costas, pescoço e pernas', tempo: '50 min', preco: 110 },
+    { id: 'sobra', nome: 'Design de sobrancelha', desc: 'Medição e acabamento com pinça', tempo: '30 min', preco: 50 }
+  ],
+  escolha: { padrao: 'nova', opcoes: [['nova', 'Primeira visita', ''], ['cliente', 'Já sou cliente', '']] },
+  conversa: o => {
+    const nova = o.escolha[0] === 'nova';
+    return { pedido: `Oi! Quero reservar ${o.serv.nome.toLowerCase()}, ${o.quando}. Meu nome é ${o.nome}${nova ? ' e é a minha primeira vez' : ''}.`, confirmacao: `Reservado, ${o.nome}! ${o.serv.nome}, ${o.quando}. O valor é ${o.valor}.${nova ? ' Chegue 10 minutos antes para a gente se conhecer.' : ''}`, lembrete: `Oi, ${o.nome}! Seu horário é amanhã às ${o.hora}. Responda 1 para confirmar ou 2 para remarcar.`, fim: 'Confirmado. Até amanhã!' };
+  }
+};
+</script>
+<script src="../base.js"></script>
+</body>
+</html>

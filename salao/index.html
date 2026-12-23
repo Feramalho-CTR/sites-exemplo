@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Site para salão de beleza com agendamento</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A cliente escolhe o serviço, a profissional e o horário, e o pedido chega pronto no WhatsApp. Demonstração.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#111111">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Site para salão de beleza com agendamento">
+<meta property="og:description" content="A cliente escolhe o serviço, a profissional e o horário, e o pedido chega pronto no WhatsApp. Demonstração.">
+<meta property="og:url" content="https://feramalho-ctr.github.io/sites-exemplo/salao/">
+<meta property="og:image" content="https://feramalho-ctr.github.io/sites-exemplo/salao/previa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%235a1030'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../base.css">
+<style>
+@font-face{font-family:'Yeseva One';font-weight:400;font-display:swap;src:url(../fontes/yeseva-one-400.woff2) format('woff2')}
+@font-face{font-family:'Figtree';font-weight:400;font-display:swap;src:url(../fontes/figtree-400.woff2) format('woff2')}
+@font-face{font-family:'Figtree';font-weight:600;font-display:swap;src:url(../fontes/figtree-600.woff2) format('woff2')}
+@font-face{font-family:'Figtree';font-weight:700;font-display:swap;src:url(../fontes/figtree-700.woff2) format('woff2')}
+:root{--a:#ffb59e;--a-txt:#3d0b20;--ink:#3d0b20;--b:#5a1030;--b-txt:#ffe9e0;--btn:#5a1030;--btn-txt:#fff;--sel:#5a1030;--sel-txt:#fff;--linha:#efd3ca;--campo:#fff6f2;--borda:#96606f;--suave:#6e3f4f;--erro:#b01a3c;--foco:#5a1030;--tit:'Yeseva One';--txt:Figtree;--raio:24px}
+input{border-radius:16px}
+.hero{overflow:visible}
+#servicos{background:var(--b);color:var(--b-txt)}
+#lista{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,5vw,72px);margin-top:18px}
+#lista article{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 18px;padding:24px 0;border-top:1px solid #a4617a}
+#lista h3{font-size:25px;grid-area:1/1}#lista .preco{font:400 26px/1.1 'Yeseva One',serif;color:#ffb59e;grid-area:1/2;text-align:right}#lista p{color:#f3cfc7;grid-area:2/1}#lista .tempo{color:#f3cfc7;text-align:right;grid-area:2/2}
+#servicos .nota{color:#f3cfc7}
+@media(max-width:700px){#lista{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<div class="aviso">Site de demonstração com dados de exemplo</div>
+<header class="topo"><div class="in">
+  <a class="marca" href="#inicio">Salão Açucena</a>
+  <nav><a href="#servicos">Serviços</a><a href="#onde">Onde fica</a></nav>
+</div></header>
+<main>
+<section class="hero" id="inicio"><div class="in">
+  <div class="txt">
+    <h1>O seu horário no salão, do jeito que você gosta</h1>
+    <p>Escolha o serviço, quem vai te atender e o melhor horário. A confirmação chega no WhatsApp, com um lembrete na véspera.</p>
+    <a class="btn" href="#agendar">Escolher horário</a>
+  </div>
+  <div class="arte"><svg viewBox="0 0 520 430" role="img" aria-label="Mulher de olhos fechados com cabelo longo e ondulado preso por flores">
+  <defs><linearGradient id="cab" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a2342"/><stop offset="1" stop-color="#4a0c28"/></linearGradient><linearGradient id="pel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d99a78"/><stop offset="1" stop-color="#c07f5e"/></linearGradient></defs>
+  <circle cx="262" cy="214" r="196" fill="#ff9a7d"/>
+  <path d="M262 36c-96 0-150 66-150 150 0 60-46 70-46 130 0 46 30 62 20 114h352c-14-50 24-70 18-122-6-50-44-62-44-122 0-88-56-150-150-150z" fill="url(#cab)"/>
+  <path d="M150 430c-34-44 6-76-14-128-12-32-4-66 14-90M392 430c26-46-16-78 4-126 14-34 0-70-18-92M196 430c-12-30 4-52 0-84M346 430c10-32-10-54-4-86" fill="none" stroke="#b04a68" stroke-width="6" stroke-linecap="round"/>
+  <path d="M226 296h76v44c0 26 34 32 70 44 20 8 30 24 32 46H124c2-22 12-38 32-46 36-12 70-18 70-44z" fill="url(#pel)"/>
+  <path d="M226 304c20 24 52 26 76 4v20c-22 20-56 18-76-4z" fill="#a5674a"/>
+  <path d="M124 430c4-30 26-44 58-50 20 30 140 30 164 0 32 6 54 20 58 50z" fill="#fff3ec"/>
+  <path d="M178 186c0-58 36-92 86-92s86 34 86 92c0 70-38 126-86 126s-86-56-86-126z" fill="url(#pel)"/>
+  <path d="M174 206c-4-60 26-96 70-104 60 4 98 34 112 92 14-70-28-128-92-128S158 126 174 206z" fill="#6b1735"/>
+  <path d="M204 194c10 10 26 10 36 0M288 194c10 10 26 10 36 0" fill="none" stroke="#3d0b20" stroke-width="5" stroke-linecap="round"/><path d="M202 170c12-9 26-10 38-4M288 166c12-6 26-5 38 4" fill="none" stroke="#6b1735" stroke-width="5" stroke-linecap="round"/>
+  <path d="M264 196c-2 20-8 30-6 36 2 5 10 5 14 2" fill="none" stroke="#9a5a3e" stroke-width="4" stroke-linecap="round"/>
+  <path d="M238 262c10-8 18-8 26-3 8-5 16-5 26 3-8 14-18 18-26 18s-18-4-26-18z" fill="#b01a3c"/><path d="M238 262c18 5 34 5 52 0" stroke="#7d1230" stroke-width="3" fill="none"/>
+  <circle cx="212" cy="230" r="15" fill="#e8836b" opacity=".55"/><circle cx="316" cy="230" r="15" fill="#e8836b" opacity=".55"/>
+  <g id="flor"><g fill="#fff3ec"><ellipse cx="360" cy="96" rx="17" ry="25"/><ellipse cx="360" cy="150" rx="17" ry="25"/><ellipse cx="333" cy="123" rx="25" ry="17"/><ellipse cx="387" cy="123" rx="25" ry="17"/><ellipse cx="341" cy="104" rx="20" ry="16" transform="rotate(45 341 104)"/><ellipse cx="379" cy="104" rx="20" ry="16" transform="rotate(-45 379 104)"/><ellipse cx="341" cy="142" rx="20" ry="16" transform="rotate(-45 341 142)"/><ellipse cx="379" cy="142" rx="20" ry="16" transform="rotate(45 379 142)"/></g><circle cx="360" cy="123" r="14" fill="#ffc34d"/></g>
+  <g fill="#ffd9cb"><circle cx="410" cy="176" r="13"/><circle cx="426" cy="190" r="13"/><circle cx="406" cy="198" r="13"/><circle cx="390" cy="186" r="13"/></g><circle cx="408" cy="187" r="8" fill="#ffc34d"/>
+</svg>
+  <div class="notif" aria-hidden="true"><b>Salão Açucena <span>no WhatsApp</span></b>Tudo certo, Marina! Escova com a Lia, sábado às 10h30.</div></div>
+</div></section>
+<section class="band" id="agendar"><div class="in">
+  <h2>Reserve o seu horário</h2>
+  <div class="duo">
+    <form id="f" novalidate>
+      <div><label class="t" for="nome">Seu nome</label><input id="nome" maxlength="30" autocomplete="off" value="Marina" required aria-describedby="erro"><p class="erro" id="erro" role="alert"></p></div>
+      <fieldset><legend>O que você vai fazer?</legend><div class="op" data-k="serv"></div></fieldset>
+      <fieldset><legend>Com quem?</legend><div class="op" data-k="escolha" data-c="3"></div></fieldset>
+      <fieldset><legend>Dia</legend><div class="op" data-k="dia"></div></fieldset>
+      <fieldset><legend>Horário</legend><div class="op" data-k="hora"></div><p class="nota" id="trocou" role="status"></p></fieldset>
+      <div class="fim"><span class="total" id="total"></span><button class="btn" type="submit">Confirmar agendamento</button></div>
+    </form>
+    <div>
+      <div class="fone"><header>Salão Açucena<small>Atendimento automático</small></header><div class="chat" id="chat" aria-live="off"></div></div>
+      <p class="nota">Conversa simulada: nada é enviado de verdade nesta demonstração.</p>
+    </div>
+  </div>
+</div></section>
+<section class="band" id="servicos"><div class="in"><h2>Serviços e preços</h2><div id="lista"></div><p class="nota">Preços de exemplo. No site do cliente entram os valores dele.</p></div></section>
+<section class="band" id="onde"><div class="in par">
+  <div><h2>Horário e endereço</h2><dl><div><dt>Terça a sexta</dt><dd>9h às 19h</dd></div><div><dt>Sábado</dt><dd>8h às 17h</dd></div><div><dt>Domingo e segunda</dt><dd>Fechado</dd></div><div><dt>Endereço</dt><dd>Rua de exemplo, 100, Joinville</dd></div></dl></div>
+  <div><h2>Antes de vir</h2><ul><li>Para coloração, conte o que já passou no cabelo.</li><li>Traga uma foto do resultado que você imagina.</li><li>Para penteado de festa, marque também um teste.</li><li>Precisa remarcar? Responda ao lembrete.</li></ul></div>
+</div></section>
+
+<section class="band" id="quero"><div class="in">
+  <h2>Quer um site assim para o seu salão?</h2>
+  <p>Entram o seu nome, as suas cores, os seus serviços e os seus preços. O pedido chega pronto no seu WhatsApp. A resposta e o lembrete automáticos são um serviço opcional.</p>
+  <p><b>Para começar, responda à mensagem do Felipe no WhatsApp.</b></p>
+</div></section>
+</main>
+<footer><div class="in"><span>Salão Açucena é uma marca fictícia.</span><span>Demonstração feita por Felipe, da FR Tech, em Joinville.</span></div></footer>
+<script>
+window.SITE = {
+  fecha: [0, 1], semana: ['09:00', '10:30', '13:30', '15:00', '16:30', '18:00'], sabado: ['08:00', '10:30', '13:00', '15:00'],
+  padrao: 'escova', semPreco: '',
+  servicos: [
+    { id: 'corte', nome: 'Corte', desc: 'Lavagem, corte e finalização', tempo: '1 hora', preco: 90 },
+    { id: 'escova', nome: 'Escova', desc: 'Lisa ou modelada, com proteção térmica', tempo: '45 min', preco: 60 },
+    { id: 'hidra', nome: 'Hidratação', desc: 'Tratamento escolhido depois de ver o fio', tempo: '1 hora', preco: 110 },
+    { id: 'cor', nome: 'Coloração de raiz', desc: 'Retoque com escova inclusa', tempo: '2 horas', preco: 160 }
+  ],
+  escolha: { padrao: 'lia', opcoes: [['lia', 'Lia', 'corte e escova'], ['rosa', 'Rosa', 'cor e química'], ['livre', 'Tanto faz', 'quem estiver livre']] },
+  conversa: o => {
+    const com = o.escolha[0] === 'livre' ? 'com quem estiver livre' : 'com a ' + o.escolha[1];
+    return { pedido: `Oi! Queria marcar ${o.serv.nome.toLowerCase()} ${com}, ${o.quando}. Meu nome é ${o.nome}.`, confirmacao: `Tudo certo, ${o.nome}! ${o.serv.nome} ${com}, ${o.quando}. O valor é ${o.valor}.`, lembrete: `Oi, ${o.nome}! Seu horário é amanhã às ${o.hora}. Responda 1 para confirmar ou 2 para remarcar.`, fim: 'Confirmado. Até amanhã!' };
+  }
+};
+</script>
+<script src="../base.js"></script>
+</body>
+</html>

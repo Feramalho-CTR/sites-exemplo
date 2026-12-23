@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Site para barbearia com agendamento</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="O cliente escolhe o corte, o barbeiro e o horário, e o pedido chega pronto no WhatsApp. Demonstração.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#111111">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Site para barbearia com agendamento">
+<meta property="og:description" content="O cliente escolhe o corte, o barbeiro e o horário, e o pedido chega pronto no WhatsApp. Demonstração.">
+<meta property="og:url" content="https://feramalho-ctr.github.io/sites-exemplo/barbearia/">
+<meta property="og:image" content="https://feramalho-ctr.github.io/sites-exemplo/barbearia/previa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23b3261e'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../base.css">
+<style>
+@font-face{font-family:'Bevan';font-weight:400;font-display:swap;src:url(../fontes/bevan-400.woff2) format('woff2')}
+@font-face{font-family:'Barlow';font-weight:400;font-display:swap;src:url(../fontes/barlow-400.woff2) format('woff2')}
+@font-face{font-family:'Barlow';font-weight:600;font-display:swap;src:url(../fontes/barlow-600.woff2) format('woff2')}
+@font-face{font-family:'Barlow';font-weight:700;font-display:swap;src:url(../fontes/barlow-700.woff2) format('woff2')}
+:root{--a:#b3261e;--a-txt:#fff;--ink:#17110f;--b:#17110f;--b-txt:#fff;--btn:#b3261e;--btn-txt:#fff;--sel:#17110f;--sel-txt:#fff;--linha:#dcd5d2;--campo:#f7f4f3;--borda:#7a6f6b;--suave:#5d5350;--erro:#b3261e;--foco:#17110f;--tit:Bevan;--txt:Barlow;--raio:4px}
+.hero .btn{background:#fff;color:#17110f}
+@media(min-width:641px){.hero .in{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}}
+@media(max-width:640px){.marca{font-size:18px}}
+#precos{background:var(--b);color:var(--b-txt)}
+#precos h2{text-align:center}
+#lista{max-width:820px;margin:30px auto 0;border:3px solid #fff;padding:8px clamp(16px,4vw,40px)}
+#lista article{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 20px;padding:18px 0;border-bottom:2px dotted #8d827e}
+#lista article:last-child{border:0}#lista h3{font-size:clamp(20px,3vw,26px)}#lista p{grid-row:2;color:#d8cfcc}
+#lista .preco{font:400 clamp(24px,3.4vw,32px)/1 Bevan,serif;color:#fff}#lista .tempo{grid-row:2;color:#d8cfcc;text-align:right}
+#precos .nota{color:#d8cfcc;text-align:center;margin:16px auto 0}
+</style>
+</head>
+<body>
+<div class="aviso">Site de demonstração com dados de exemplo</div>
+<header class="topo"><div class="in">
+  <a class="marca" href="#inicio">Barbearia Tramela</a>
+  <nav><a href="#precos">Preços</a><a href="#onde">Onde fica</a></nav>
+</div></header>
+<main>
+<section class="hero" id="inicio"><div class="in">
+  <div class="txt">
+    <h1>Seu corte com hora marcada, sem fila</h1>
+    <p>Escolha o serviço, o barbeiro e o horário. A confirmação chega no seu WhatsApp e, na véspera, você recebe um lembrete.</p>
+    <a class="btn" href="#agendar">Marcar horário</a>
+  </div>
+  <div class="arte"><svg viewBox="0 0 520 430" role="img" aria-label="Cadeira de barbeiro ao lado do poste listrado de barbearia">
+  <defs><pattern id="lis" width="60" height="60" patternUnits="userSpaceOnUse" patternTransform="rotate(-38)"><rect width="60" height="60" fill="#fff"/><rect width="60" height="20" fill="#b3261e"/><rect y="30" width="60" height="16" fill="#1d3f8f"/></pattern>
+  <linearGradient id="cr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8f9499"/><stop offset=".35" stop-color="#f3f5f6"/><stop offset="1" stop-color="#7b8085"/></linearGradient>
+  <linearGradient id="br" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".0"/><stop offset=".25" stop-color="#fff" stop-opacity=".55"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#17110f" stop-opacity=".35"/></linearGradient></defs>
+  <circle cx="230" cy="236" r="190" fill="#8f1a14"/>
+  <g><rect x="414" y="86" width="64" height="250" fill="url(#lis)"/><rect x="414" y="86" width="64" height="250" fill="url(#br)"/>
+  <rect x="402" y="62" width="88" height="28" rx="5" fill="url(#cr)"/><circle cx="446" cy="42" r="24" fill="url(#cr)"/><rect x="402" y="332" width="88" height="28" rx="5" fill="url(#cr)"/><path d="M412 360h68l-14 26h-40z" fill="url(#cr)"/></g>
+  <rect x="196" y="352" width="44" height="50" fill="url(#cr)"/><ellipse cx="218" cy="414" rx="104" ry="18" fill="url(#cr)"/><ellipse cx="218" cy="409" rx="104" ry="12" fill="#c9cdd0"/>
+  <rect x="172" y="66" width="92" height="42" rx="14" fill="#2c2320"/><rect x="204" y="104" width="28" height="22" fill="url(#cr)"/>
+  <path d="M138 142c0-14 10-22 24-22h112c14 0 24 8 24 22l-8 132H146z" fill="#2c2320"/><path d="M250 120h24c14 0 24 8 24 22l-8 132h-34z" fill="#17110f"/>
+  <g stroke="#5a4a45" stroke-width="4" fill="none"><path d="M178 134l6 128M218 132v130M258 134l-6 128"/></g>
+  <rect x="112" y="268" width="212" height="46" rx="16" fill="#3a2e2a"/><path d="M260 268h48c10 0 16 8 16 16v14c0 10-8 16-16 16h-48z" fill="#221a17"/>
+  <rect x="96" y="214" width="26" height="100" rx="10" fill="url(#cr)"/><rect x="314" y="214" width="26" height="100" rx="10" fill="url(#cr)"/>
+  <rect x="84" y="200" width="52" height="24" rx="12" fill="#17110f"/><rect x="300" y="200" width="52" height="24" rx="12" fill="#17110f"/>
+  <path d="M150 314h136l-14 40H164z" fill="url(#cr)"/><rect x="142" y="372" width="152" height="14" rx="7" fill="#17110f"/>
+  <g transform="translate(62 92) rotate(-24)" fill="none" stroke="#fff" stroke-width="9"><circle cx="-16" cy="66" r="15"/><circle cx="18" cy="66" r="15"/><path d="M-9 52L22-34M11 52L-20-34" stroke-linecap="round"/></g>
+</svg>
+  <div class="notif" aria-hidden="true"><b>Barbearia Tramela <span>no WhatsApp</span></b>Fechado, Caio! Corte e barba com o Davi, sexta às 18h.</div></div>
+</div></section>
+<section class="band" id="precos"><div class="in"><h2>Tabela da casa</h2><div id="lista"></div><p class="nota">Preços de exemplo. No site do cliente entram os valores dele.</p></div></section>
+<section class="band" id="agendar"><div class="in">
+  <h2>Marque o seu horário</h2>
+  <div class="duo">
+    <form id="f" novalidate>
+      <div><label class="t" for="nome">Seu nome</label><input id="nome" maxlength="30" autocomplete="off" value="Caio" required aria-describedby="erro"><p class="erro" id="erro" role="alert"></p></div>
+      <fieldset><legend>Serviço</legend><div class="op" data-k="serv"></div></fieldset>
+      <fieldset><legend>Barbeiro</legend><div class="op" data-k="escolha" data-c="3"></div></fieldset>
+      <fieldset><legend>Dia</legend><div class="op" data-k="dia"></div></fieldset>
+      <fieldset><legend>Horário</legend><div class="op" data-k="hora"></div><p class="nota" id="trocou" role="status"></p></fieldset>
+      <div class="fim"><span class="total" id="total"></span><button class="btn" type="submit">Confirmar agendamento</button></div>
+    </form>
+    <div>
+      <div class="fone"><header>Barbearia Tramela<small>Atendimento automático</small></header><div class="chat" id="chat" aria-live="off"></div></div>
+      <p class="nota">Conversa simulada: nada é enviado de verdade nesta demonstração.</p>
+    </div>
+  </div>
+</div></section>
+<section class="band" id="onde"><div class="in par">
+  <div><h2>Horário e endereço</h2><dl><div><dt>Terça a sexta</dt><dd>9h às 20h</dd></div><div><dt>Sábado</dt><dd>8h às 17h</dd></div><div><dt>Domingo e segunda</dt><dd>Fechado</dd></div><div><dt>Endereço</dt><dd>Rua de exemplo, 100, Joinville</dd></div></dl></div>
+  <div><h2>Bom saber</h2><ul><li>Chegou uns minutos antes? A casa tem espera com café.</li><li>Atrasou mais de 10 minutos? Avise pelo WhatsApp.</li><li>Criança também tem horário marcado.</li><li>Precisa remarcar? Responda ao lembrete.</li></ul></div>
+</div></section>
+
+<section class="band" id="quero"><div class="in">
+  <h2>Quer um site assim para a sua barbearia?</h2>
+  <p>Entram o seu nome, as suas cores, os seus serviços e os seus preços. O pedido chega pronto no seu WhatsApp. A resposta e o lembrete automáticos são um serviço opcional.</p>
+  <p><b>Para começar, responda à mensagem do Felipe no WhatsApp.</b></p>
+</div></section>
+</main>
+<footer><div class="in"><span>Barbearia Tramela é uma marca fictícia.</span><span>Demonstração feita por Felipe, da FR Tech, em Joinville.</span></div></footer>
+<script>
+window.SITE = {
+  fecha: [0, 1], semana: ['09:00', '10:30', '14:00', '16:00', '18:00', '19:00'], sabado: ['08:00', '09:30', '11:00', '14:00', '15:30'],
+  padrao: 'combo', semPreco: '',
+  servicos: [
+    { id: 'corte', nome: 'Corte', desc: 'Máquina ou tesoura, com acabamento na navalha', tempo: '30 min', preco: 45 },
+    { id: 'barba', nome: 'Barba', desc: 'Toalha quente e navalha', tempo: '30 min', preco: 35 },
+    { id: 'combo', nome: 'Corte e barba', desc: 'O pacote completo, sem pressa', tempo: '1 hora', preco: 75 },
+    { id: 'infantil', nome: 'Corte infantil', desc: 'Até 10 anos, no tempo da criança', tempo: '40 min', preco: 40 }
+  ],
+  escolha: { padrao: 'davi', opcoes: [['davi', 'Davi', 'corte e barba'], ['rui', 'Rui', 'corte infantil'], ['livre', 'Tanto faz', 'quem estiver livre']] },
+  conversa: o => {
+    const com = o.escolha[0] === 'livre' ? 'com quem estiver livre' : 'com o ' + o.escolha[1];
+    return { pedido: `Opa! Quero marcar ${o.serv.nome.toLowerCase()} ${com}, ${o.quando}. É para ${o.nome}.`, confirmacao: `Fechado, ${o.nome}! ${o.serv.nome} ${com}, ${o.quando}. Fica ${o.valor}.`, lembrete: `${o.nome}, seu horário é amanhã às ${o.hora}. Responda 1 para confirmar ou 2 para remarcar.`, fim: 'Confirmado. Até amanhã!' };
+  }
+};
+</script>
+<script src="../base.js"></script>
+</body>
+</html>
