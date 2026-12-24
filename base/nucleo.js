@@ -85,7 +85,7 @@
     const lista = []; dias.forEach(d => { const l = livresDe(d.v); lista.push({ d, h: l[lista.length % l.length] }); });
     e.innerHTML = lista.slice(0, 3).map(({ d, h }) => `<button type="button" data-pede="dia=${d.v};hora=${h}"><span class="oculto">Marcar ${d.l}, ${d.v}, às ${falada(h)}</span><span aria-hidden="true">${d.c}, ${d.v}<b>${falada(h)}</b></span></button>`).join('');
   });
-  const hoje = $(`[data-dias~="${new Date().getDay()}"]`); if (hoje) hoje.classList.add('hoje');
+  const ag0 = new Date(), hoje = feriados.includes(dois(ag0.getDate()) + '/' + dois(ag0.getMonth() + 1)) ? null : $(`[data-dias~="${ag0.getDay()}"]`); if (hoje) hoje.classList.add('hoje');
 
   /* ---------- cenas em vídeo ---------- */
   const raiz = document.documentElement, videos = $$('video[data-src]'), economia = navigator.connection && navigator.connection.saveData;
