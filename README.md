@@ -1,13 +1,9 @@
-# Sites de exemplo por segmento
+# Sites de exemplo da FR Tech
 
-Demonstrações da FR Tech para pequenos negócios. Todas as marcas, preços, nomes e endereços são fictícios, e o agendamento é simulado: nada é enviado.
+Demonstrações com marcas fictícias. O agendamento é simulado: nada é enviado.
 
-| Segmento | Endereço |
-|---|---|
-| Clínica odontológica | https://feramalho-ctr.github.io/sites-exemplo/odontologia/ |
-| Clínica de estética | https://feramalho-ctr.github.io/sites-exemplo/estetica/ |
-| Salão de beleza | https://feramalho-ctr.github.io/sites-exemplo/salao/ |
-| Barbearia | https://feramalho-ctr.github.io/sites-exemplo/barbearia/ |
+- `odontologia/`, `estetica/`, `salao/` e `barbearia/`: cada pasta tem a página (`index.html`), o visual (`estilo.css`) e as imagens (`img/`).
+- `base/`: agendamento, conversa simulada, vídeos e estilos comuns aos cinco sites.
+- `fontes/`: fontes livres (SIL OFL), servidas daqui mesmo.
 
-HTML, CSS e JavaScript puros. `base.css` e `base.js` são comuns; cada página define cores, fontes, textos e serviços.
-As fontes em `fontes/` têm licença SIL Open Font License.
+As imagens e os vídeos foram criados em 3D para estes sites. Ao vender, troque a marca, os textos, os preços e as imagens pelas do cliente.

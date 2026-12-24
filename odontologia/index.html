@@ -2,117 +2,112 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Site para clínica odontológica com agendamento</title>
-<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="O paciente escolhe o motivo, o dia e o horário, e o pedido chega pronto no WhatsApp. Demonstração.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#111111">
+<meta name="theme-color" content="#0a3fd0">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="Site para clínica odontológica com agendamento">
 <meta property="og:description" content="O paciente escolhe o motivo, o dia e o horário, e o pedido chega pronto no WhatsApp. Demonstração.">
 <meta property="og:url" content="https://feramalho-ctr.github.io/sites-exemplo/odontologia/">
-<meta property="og:image" content="https://feramalho-ctr.github.io/sites-exemplo/odontologia/previa.jpg">
+<meta property="og:image" content="https://feramalho-ctr.github.io/sites-exemplo/odontologia/previa.jpg?v=4">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231a56d6'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23fff'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="../base.css">
-<style>
-@font-face{font-family:'Quicksand';font-weight:700;font-display:swap;src:url(../fontes/quicksand-700.woff2) format('woff2')}
-@font-face{font-family:'Nunito Sans';font-weight:400;font-display:swap;src:url(../fontes/nunito-sans-400.woff2) format('woff2')}
-@font-face{font-family:'Nunito Sans';font-weight:600;font-display:swap;src:url(../fontes/nunito-sans-600.woff2) format('woff2')}
-@font-face{font-family:'Nunito Sans';font-weight:700;font-display:swap;src:url(../fontes/nunito-sans-700.woff2) format('woff2')}
-:root{--a:#1a56d6;--a-txt:#fff;--ink:#071c40;--b:#ffc2c7;--b-txt:#071c40;--btn:#1a56d6;--btn-txt:#fff;--sel:#1a56d6;--sel-txt:#fff;--linha:#cfdcf5;--campo:#f3f7ff;--borda:#5c74a3;--suave:#45587d;--erro:#b3202c;--foco:#071c40;--tit:Quicksand;--txt:'Nunito Sans';--peso:700;--raio:16px}
-.hero .btn{background:#fff;color:#0c3b9c}.notif{margin-top:-5px}
-#passos{background:var(--b)}
-#passos ol{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,48px)}
-#passos li{display:grid;gap:8px;align-content:start}#passos svg{width:84px;height:84px}
-#trat ul{list-style:none;padding:0;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,5vw,64px)}
-#trat li{padding:18px 0;border-top:2px solid var(--linha)}#trat li b{display:block;font:700 21px/1.2 Quicksand,sans-serif}
-.rt{margin-top:22px;font-size:15px;color:var(--suave)}
-@media(max-width:700px){#passos ol,#trat ul{grid-template-columns:minmax(0,1fr)}#passos li{grid-template-columns:72px minmax(0,1fr);gap:4px 16px}#passos svg{width:72px;height:72px;grid-row:1/3}}
-</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a3fd0'/%3E%3Cpath transform='translate(5 5) scale(.69)' fill='%23fff' d='M9.6 3.5C5.4 3.5 3 6.900 3 11c0 3.300 1.500 5.200 2.200 8.200.7 3.100.9 9.300 3.800 9.300 3.300 0 2.600-8.500 7-8.500s3.700 8.500 7 8.500c2.900 0 3.100-6.200 3.800-9.300C27.500 16.200 29 14.300 29 11c0-4.100-2.400-7.500-6.600-7.500-2.700 0-4.100 1.400-6.400 1.400S12.300 3.500 9.600 3.500z'/%3E%3C/svg%3E">
+<link rel="preload" href="../fontes/onest.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/abertura.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="../base/nucleo.css?v=4">
+<link rel="stylesheet" href="estilo.css?v=4">
 </head>
 <body>
-<div class="aviso">Site de demonstração com dados de exemplo</div>
-<header class="topo"><div class="in">
-  <a class="marca" href="#inicio">Clínica Marfim</a>
-  <nav><a href="#trat">Tratamentos</a><a href="#onde">Onde fica</a></nav>
-</div></header>
+<a class="pular" href="#agendar">Ir para o agendamento</a>
 <main>
-<section class="hero" id="inicio"><div class="in">
-  <div class="txt">
+<section class="abre">
+  <div class="cena "><img src="img/abertura.webp" alt="Dente de porcelana girando devagar ao lado de um espelho odontológico, em fundo azul" fetchpriority=high><video data-src="img/abertura.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></div>
+  <div class="veu"></div>
+  <p class="aviso" style="max-width:none">Site de demonstração com marca e dados fictícios</p>
+  <header class="topo larg"><a class="logo" href="#inicio"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M9.6 3.5C5.4 3.5 3 6.9 3 11c0 3.300 1.500 5.200 2.200 8.200.7 3.100.9 9.300 3.800 9.300 3.300 0 2.600-8.500 7-8.500s3.700 8.500 7 8.500c2.900 0 3.100-6.200 3.800-9.300C27.500 16.200 29 14.300 29 11c0-4.100-2.400-7.500-6.600-7.500-2.700 0-4.100 1.400-6.400 1.400S12.300 3.500 9.600 3.500z"/></svg>Clínica Marfim</a><nav aria-label="Páginas"><a href="#tratamentos">Tratamentos</a><a href="#primeira">Primeira consulta</a><a href="#onde">Onde fica</a><a class="marcar" href="#agendar">Marcar</a></nav></header>
+  <div class="larg txt" id="inicio">
     <h1>Marque sua consulta sem esperar na linha</h1>
-    <p>Escolha o motivo e o horário aqui mesmo. A confirmação chega no seu WhatsApp e, na véspera, você recebe um lembrete.</p>
-    <a class="btn" href="#agendar">Marcar consulta</a>
+    <p class="sub">Escolha o motivo e o horário aqui mesmo. A confirmação chega no seu WhatsApp e, na véspera, você recebe um lembrete.</p>
   </div>
-  <div class="arte"><svg viewBox="0 0 520 430" role="img" aria-label="Dente sorridente segurando uma escova com pasta">
-  <defs><linearGradient id="de" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#cfe0ff"/></linearGradient><linearGradient id="ca" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff8f98"/><stop offset="1" stop-color="#e2606c"/></linearGradient></defs>
-  <circle cx="250" cy="224" r="194" fill="#0f43b4"/>
-  <path d="M250 98c-26-22-58-30-88-20-44 14-62 62-52 118 8 44 22 62 28 112 6 54 14 102 42 102 30 0 22-88 70-88s40 88 70 88c28 0 36-48 42-102 6-50 20-68 28-112 10-56-8-104-52-118-30-10-62-2-88 20z" fill="url(#de)"/>
-  <path d="M338 78c44 14 62 62 52 118-8 44-22 62-28 112-6 54-14 102-42 102-12 0-18-14-22-32 34-60 60-190 14-298 8-4 18-4 26-2z" fill="#a9c6fb" opacity=".6"/>
-  <path d="M146 122c8-16 24-24 42-22" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
-  <circle cx="206" cy="190" r="13" fill="#071c40"/><circle cx="294" cy="190" r="13" fill="#071c40"/><circle cx="210" cy="185" r="4.500" fill="#fff"/><circle cx="298" cy="185" r="4.500" fill="#fff"/>
-  <path d="M208 224c10 34 74 34 84 0z" fill="#b3202c"/><path d="M212 224h76c-2 8-6 12-10 14h-56c-4-2-8-6-10-14z" fill="#fff"/>
-  <circle cx="176" cy="222" r="14" fill="#ffc2c7"/><circle cx="324" cy="222" r="14" fill="#ffc2c7"/>
-  <g transform="rotate(16 430 230)"><rect x="416" y="120" width="28" height="270" rx="14" fill="url(#ca)"/><rect x="410" y="42" width="40" height="96" rx="14" fill="#e2606c"/><rect x="382" y="50" width="32" height="80" rx="4" fill="#fff"/><g stroke="#b9cdf4" stroke-width="3"><path d="M384 62h28M384 76h28M384 90h28M384 104h28M384 118h28"/></g><path d="M384 48c-22-2-24 18-12 22-18 4-16 26 0 26-14 8-8 28 14 24z" fill="#7fe0d0"/></g>
-  <path d="M366 262c30-10 46-8 62 4" fill="none" stroke="#cfe0ff" stroke-width="22" stroke-linecap="round"/><circle cx="430" cy="266" r="17" fill="#e6efff"/><path d="M132 262c-30 0-42 16-46 40" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round"/><circle cx="86" cy="304" r="16" fill="#fff"/>
-  <g fill="#fff"><path d="M68 108l7 19 19 7-19 7-7 19-7-19-19-7 19-7zM118 50l5 13 13 5-13 5-5 13-5-13-13-5 13-5zM470 330l5 13 13 5-13 5-5 13-5-13-13-5 13-5z"/></g>
-</svg>
-  <div class="notif" aria-hidden="true"><b>Clínica Marfim <span>no WhatsApp</span></b>Olá, André! Sua avaliação está marcada: terça às 14h.</div></div>
+  <div class="larg balcao"><div class="livres"><p>Próximos horários livres</p><div data-livres></div></div><a class="bt" href="#agendar">Ver todos os horários</a></div>
+  <button class="pausa" type="button" aria-label="Pausar animação"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="p1" d="M7 4h4v16H7zM13 4h4v16h-4z"/><path class="p2" d="M7 4l13 8-13 8z"/></svg></button>
+</section>
+<section class="trat" id="tratamentos"><div class="larg">
+  <h2>O que a clínica faz</h2>
+  <ul>
+    <li class="on"><h3><button type="button" aria-expanded="true">Limpeza e prevenção</button></h3><div class="corpo"><p>Para manter tudo em dia e achar um problema enquanto ele é pequeno.</p><button class="lk" type="button" data-pede="serv=limpa">Marcar consulta</button></div><img src="img/limpeza.webp" alt="Dente recebendo escovação com espuma" width="900" height="900" loading="lazy" decoding="async"></li>
+    <li><h3><button type="button" aria-expanded="false">Restauração</button></h3><div class="corpo"><p>Para dentes com cárie ou fratura. A peça repõe só a parte perdida.</p><button class="lk" type="button" data-pede="serv=aval">Marcar consulta</button></div><img src="img/restauracao.webp" alt="Dente com uma peça de cerâmica encaixando no centro" width="900" height="900" loading="lazy" decoding="async"></li>
+    <li><h3><button type="button" aria-expanded="false">Aparelho ortodôntico</button></h3><div class="corpo"><p>Fixo ou alinhador, conforme o caso e a rotina de quem usa.</p><button class="lk" type="button" data-pede="serv=apar">Marcar consulta</button></div><img src="img/aparelho.webp" alt="Dentes da frente com aparelho fixo" width="900" height="900" loading="lazy" decoding="async"></li>
+    <li><h3><button type="button" aria-expanded="false">Implante e prótese</button></h3><div class="corpo"><p>Para repor dentes perdidos, da raiz à coroa.</p><button class="lk" type="button" data-pede="serv=aval">Marcar consulta</button></div><img src="img/implante.webp" alt="Coroa de dente sobre um parafuso de implante" width="900" height="900" loading="lazy" decoding="async"></li>
+    <li><h3><button type="button" aria-expanded="false">Tratamento de canal</button></h3><div class="corpo"><p>Para salvar o dente sempre que for possível.</p><button class="lk" type="button" data-pede="serv=aval">Marcar consulta</button></div><img src="img/canal.webp" alt="Dente em corte, mostrando a polpa e os canais" width="900" height="900" loading="lazy" decoding="async"></li>
+    <li><h3><button type="button" aria-expanded="false">Odontopediatria</button></h3><div class="corpo"><p>Para a primeira visita das crianças, no tempo delas.</p><button class="lk" type="button" data-pede="serv=aval">Marcar consulta</button></div><img src="img/infantil.webp" alt="Um dente grande ao lado de um dente pequeno" width="900" height="900" loading="lazy" decoding="async"></li>
+  </ul>
+  <p class="obs">No seu site entram aqui o nome e o CRO da clínica e do responsável técnico, como pede o Código de Ética Odontológica. Esta página não mostra preços nem promete resultados.</p>
 </div></section>
-<section class="band" id="agendar"><div class="in">
+<section class="primeira" id="primeira"><div class="larg">
+  <h2>Como é a primeira consulta</h2>
+  <ol data-ve><li><b>Conversa</b>Você conta o que sente e tira as dúvidas, sem pressa.</li><li><b>Avaliação</b>O dentista examina e explica o que encontrou.</li><li><b>Plano por escrito</b>Você recebe as opções e os valores para decidir em casa.</li></ol>
+</div></section>
+<section class="marca-hora" id="agendar"><div class="larg">
   <h2>Marque a sua consulta</h2>
-  <div class="duo">
+  <div class="agenda">
     <form id="f" novalidate>
-      <div><label class="t" for="nome">Seu nome</label><input id="nome" maxlength="30" autocomplete="off" value="André" required aria-describedby="erro"><p class="erro" id="erro" role="alert"></p></div>
-      <fieldset><legend>Motivo da consulta</legend><div class="op" data-k="serv"></div></fieldset>
-      <fieldset><legend>Como vai ser?</legend><div class="op" data-k="escolha" data-c="2"></div></fieldset>
-      <fieldset><legend>Dia</legend><div class="op" data-k="dia"></div></fieldset>
-      <fieldset><legend>Horário</legend><div class="op" data-k="hora"></div><p class="nota" id="trocou" role="status"></p></fieldset>
-      <div class="fim"><span class="total" id="total"></span><button class="btn" type="submit">Confirmar agendamento</button></div>
+      <div><label class="r" for="nome">Seu nome</label><input id="nome" maxlength="30" autocomplete="off" value="André" required aria-describedby="erro"><p class="erro" id="erro" role="alert"></p></div>
+      <fieldset><legend>Motivo da consulta</legend><div class="ops linhas" data-ops="serv"></div></fieldset>
+      <fieldset><legend>Como vai ser?</legend><div class="ops blocos" data-ops="escolha"></div></fieldset>
+      <fieldset><legend>Dia</legend><div class="ops dias" data-ops="dia"></div></fieldset>
+      <fieldset><legend>Horário</legend><div class="ops horas" data-ops="hora"></div><p class="dica" id="trocou" role="status"></p></fieldset>
+      <div class="fecho"><p class="resumo" id="resumo"></p><button class="bt" type="submit">Confirmar pedido</button></div>
     </form>
-    <div>
-      <div class="fone"><header>Clínica Marfim<small>Atendimento automático</small></header><div class="chat" id="chat" aria-live="off"></div></div>
-      <p class="nota">Conversa simulada: nada é enviado. A resposta e o lembrete automáticos são um serviço opcional.</p>
+    <div class="tel">
+      <div class="apar"><div class="telaz"><header><i><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M9.6 3.5C5.4 3.5 3 6.9 3 11c0 3.300 1.500 5.200 2.200 8.200.7 3.100.9 9.300 3.800 9.300 3.300 0 2.600-8.500 7-8.500s3.700 8.500 7 8.500c2.900 0 3.100-6.200 3.800-9.300C27.500 16.200 29 14.300 29 11c0-4.100-2.400-7.500-6.600-7.500-2.700 0-4.100 1.400-6.400 1.400S12.300 3.500 9.600 3.500z"/></svg></i><span><b>Clínica Marfim</b><small>Atendimento automático</small></span></header><div class="chat" id="chat" aria-live="off"></div></div></div>
+      <p class="dica">Conversa simulada: nada é enviado. A resposta e o lembrete automáticos são um serviço opcional.</p>
     </div>
   </div>
 </div></section>
-<section class="band" id="passos"><div class="in"><h2>Como funciona a primeira consulta</h2><ol>
-  <li><svg viewBox="0 0 84 84" aria-hidden="true"><circle cx="42" cy="42" r="42" fill="#fff"/><path d="M20 26h44v28H40l-12 10V54h-8z" fill="#1a56d6"/><path d="M29 36h26M29 44h17" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg><h3>Conversa</h3><p>Você conta o que sente e tira as dúvidas, sem pressa.</p></li>
-  <li><svg viewBox="0 0 84 84" aria-hidden="true"><circle cx="42" cy="42" r="42" fill="#fff"/><path d="M42 28c-6-5-13-6-18-2-7 5-7 15-4 25 2 7 3 14 7 14 5 0 4-14 10-14h10c6 0 5 14 10 14 4 0 5-7 7-14 3-10 3-20-4-25-5-4-12-3-18 2z" fill="#1a56d6"/></svg><h3>Avaliação</h3><p>O dentista examina e explica o que encontrou.</p></li>
-  <li><svg viewBox="0 0 84 84" aria-hidden="true"><circle cx="42" cy="42" r="42" fill="#fff"/><rect x="25" y="20" width="34" height="44" rx="5" fill="#1a56d6"/><path d="M32 33l4 4 7-8M32 48l4 4 7-8M48 36h5M48 51h5" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Plano por escrito</h3><p>Você recebe as opções e os valores para decidir em casa.</p></li>
-</ol></div></section>
-<section class="band" id="trat"><div class="in"><h2>Tratamentos</h2><ul>
-  <li><b>Limpeza e prevenção</b>Para manter tudo em dia</li><li><b>Restauração</b>Para dentes com cárie ou fratura</li><li><b>Aparelho ortodôntico</b>Fixo ou alinhador, conforme o caso</li><li><b>Implante e prótese</b>Para repor dentes perdidos</li><li><b>Tratamento de canal</b>Para salvar o dente sempre que possível</li><li><b>Odontopediatria</b>Para a primeira visita das crianças</li>
-</ul><p class="rt">No seu site entram aqui o nome e o CRO da clínica e do responsável técnico, como pede o Código de Ética Odontológica. Esta página não mostra preços nem promete resultados.</p></div></section>
-<section class="band" id="onde"><div class="in par">
-  <div><h2>Horário e endereço</h2><dl><div><dt>Segunda a sexta</dt><dd>8h às 19h</dd></div><div><dt>Sábado</dt><dd>8h às 12h</dd></div><div><dt>Domingo</dt><dd>Fechado</dd></div><div><dt>Endereço</dt><dd>Rua de exemplo, 100, Joinville</dd></div></dl></div>
-  <div><h2>Antes de vir</h2><ul><li>Traga um documento e a carteirinha do convênio, se tiver.</li><li>Traga exames ou radiografias recentes.</li><li>Conte ao dentista se usa algum remédio.</li><li>Precisa remarcar? Responda ao lembrete.</li></ul></div>
+<section class="onde" id="onde"><div class="larg">
+  <div><h2>Horário e endereço</h2><dl class="horas-dl"><div data-dias="1 2 3 4 5"><dt>Segunda a sexta</dt><dd>8h às 19h</dd></div><div data-dias="6"><dt>Sábado</dt><dd>8h às 12h</dd></div><div data-dias="0"><dt>Domingo</dt><dd>Fechado</dd></div><div><dt>Endereço</dt><dd>Rua de exemplo, 100, Joinville</dd></div></dl></div>
+  <div><h2>O que trazer</h2><ul class="lista"><li>Um documento e a carteirinha do convênio, se tiver.</li><li>Exames ou radiografias recentes.</li><li>O nome dos remédios que você usa.</li><li>Precisa remarcar? Responda ao lembrete.</li></ul></div>
 </div></section>
-
-<section class="band" id="quero"><div class="in">
+<section class="oferta"><div class="larg">
   <h2>Quer um site assim para a sua clínica?</h2>
-  <p>Entram o seu nome, as suas cores, os seus serviços, a sua equipe e os seus convênios. O pedido chega pronto no seu WhatsApp. A resposta e o lembrete automáticos são um serviço opcional.</p>
-  <p><b>Para começar, responda à mensagem do Felipe no WhatsApp.</b></p>
+  <div><p>Entram o seu nome, as suas fotos, as suas cores, a sua equipe e os seus convênios. O pedido do cliente chega pronto no seu WhatsApp. A resposta e o lembrete automáticos são um serviço opcional.</p>
+    <p class="chama">Para começar, responda à mensagem do Felipe no WhatsApp.</p></div>
 </div></section>
 </main>
-<footer><div class="in"><span>Clínica Marfim é uma marca fictícia.</span><span>Demonstração feita por Felipe, da FR Tech, em Joinville.</span></div></footer>
+<footer class="rodape"><div class="larg"><span>Clínica Marfim é uma marca fictícia. Imagens criadas em 3D.</span><span>Demonstração feita por Felipe, da FR Tech, em Joinville.</span></div></footer>
+<div class="fixo"><a class="bt" href="#agendar">Marcar consulta</a></div>
 <script>
 window.SITE = {
-  fecha: [0], semana: ['08:00', '09:30', '11:00', '14:00', '15:30', '17:30'], sabado: ['08:00', '09:00', '10:30'],
-  padrao: 'aval', semPreco: 'O valor é informado pela clínica.',
-  servicos: [
-    { id: 'aval', nome: 'Avaliação', tempo: '40 min', pede: 'uma avaliação', ok: 'Sua avaliação está marcada' },
-    { id: 'limpa', nome: 'Limpeza', tempo: '1 hora', pede: 'uma limpeza', ok: 'Sua limpeza está marcada' },
-    { id: 'apar', nome: 'Aparelho', tempo: '30 min', pede: 'uma consulta sobre aparelho', ok: 'Sua consulta sobre aparelho está marcada' },
-    { id: 'ret', nome: 'Retorno', tempo: '30 min', pede: 'o meu retorno', ok: 'Seu retorno está marcado' }
+  fecha: [0], semana: ['08:00', '09:30', '11:00', '14:00', '15:30', '17:00'], sabado: ['08:00', '09:00', '10:30'],
+  campos: [
+    { k: 'serv', padrao: 'aval', valor: o => o.d, ops: [
+      { v: 'aval', t: 'Avaliação', d: '40 min', pede: 'uma avaliação', ok: 'Sua avaliação está marcada' }, { v: 'limpa', t: 'Limpeza', d: '1 hora', pede: 'uma limpeza', ok: 'Sua limpeza está marcada' },
+      { v: 'apar', t: 'Aparelho', d: '30 min', pede: 'uma consulta sobre aparelho', ok: 'Sua consulta sobre aparelho está marcada' }, { v: 'ret', t: 'Retorno', d: '30 min', pede: 'o meu retorno', ok: 'Seu retorno está marcado' } ] },
+    { k: 'escolha', padrao: 'part', ops: [{ v: 'part', t: 'Particular' }, { v: 'conv', t: 'Convênio' }] }
   ],
-  escolha: { padrao: 'part', opcoes: [['part', 'Particular', ''], ['conv', 'Convênio', '']] },
-  conversa: o => ({ pedido: `Olá! Gostaria de marcar ${o.serv.pede} para ${o.quando}${o.escolha[0] === 'conv' ? ', pelo convênio' : ''}. Meu nome é ${o.nome}.`, confirmacao: `Olá, ${o.nome}! ${o.serv.ok} para ${o.quando}.${o.escolha[0] === 'conv' ? ' Traga a carteirinha do convênio.' : ''}`, lembrete: `Olá, ${o.nome}! Sua consulta é amanhã às ${o.hora}. Responda 1 para confirmar ou 2 para remarcar.`, fim: 'Confirmado. Até amanhã!' })
+  preco: () => 0,
+  resumo: o => `${o.serv.t}, ${o.quando}. O valor é informado pela clínica.`,
+  conversa: o => ({ pedido: `Olá! Gostaria de marcar ${o.serv.pede} para ${o.quando}${o.escolha.v === 'conv' ? ', pelo convênio' : ''}. Meu nome é ${o.nome}.`, confirmacao: `Olá, ${o.nome}! ${o.serv.ok} para ${o.quando}.${o.escolha.v === 'conv' ? ' Traga a carteirinha do convênio.' : ''}`, lembrete: `Olá, ${o.nome}! Sua consulta é amanhã às ${o.hora}. Responda 1 para confirmar ou 2 para remarcar.`, fim: 'Confirmado. Até amanhã!' })
 };
 </script>
-<script src="../base.js"></script>
+<script src="../base/nucleo.js?v=4"></script>
+<script>
+/* lista de tratamentos: o escolhido aparece no palco */
+(() => {
+  const itens = [...document.querySelectorAll('.trat li')];
+  const mostra = li => itens.forEach(x => { const on = x === li; x.classList.toggle('on', on); x.querySelector('button').setAttribute('aria-expanded', on); });
+  itens.forEach(li => li.querySelector('button').addEventListener('click', () => mostra(li)));
+  mostra(itens[0]);
+  /* no celular os seis aparecem abertos, lado a lado: o título deixa de ser botão */
+  const mq = matchMedia('(max-width: 860px)'), ajusta = () => itens.forEach(li => { const b = li.querySelector('button'); b.tabIndex = mq.matches ? -1 : 0; if (mq.matches) b.removeAttribute('aria-expanded'); else b.setAttribute('aria-expanded', li.classList.contains('on')); });
+  mq.addEventListener('change', ajusta); ajusta();
+})();
+</script>
 </body>
 </html>

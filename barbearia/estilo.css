@@ -1,0 +1,66 @@
+@font-face{font-family:"League Gothic";src:url(../fontes/league-gothic.woff2) format("woff2");font-stretch:75% 100%;font-display:swap}
+@font-face{font-family:Barlow;font-weight:400;src:url(../fontes/barlow-400.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Barlow;font-weight:600;src:url(../fontes/barlow-600.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Barlow;font-weight:700;src:url(../fontes/barlow-700.woff2) format("woff2");font-display:swap}
+/* azulejo verde-garrafa, latão e o vermelho da listra */
+:root{color-scheme:only light;--fundo:#06140f;--tinta:#f2ede1;--suave:#a9bdb2;--linha:#24443a;--latao:#dba655;--verm:#c4231c;
+--acao:#dba655;--acao-h:#edbd70;--acao-t:#0a1a14;--foco:#dba655;--raio-b:3px;--raio-c:3px;--tit:"League Gothic";--txt:Barlow;
+--lv-b:#dba655;--lv-f:rgba(4,16,12,.55);--lv-hf:#dba655;--lv-ht:#0a1a14;--aviso:rgba(3,11,8,.7);--fixo:#06140f;--rod:#030b08;--rod-t:#c9d6ce;--avatar:#0a2a1f}
+h1,h2{line-height:.92;letter-spacing:-.005em}
+h2{font-size:clamp(3rem,7vw,6rem)}
+.abre{position:relative;min-height:min(100svh,980px);display:flex;flex-direction:column;overflow:hidden}
+.abre>.cena{position:absolute;inset:0;--foco-x:78%}
+.veu{position:absolute;inset:0;background:linear-gradient(180deg,rgba(3,13,10,.82),rgba(3,13,10,0) 170px),linear-gradient(90deg,rgba(3,13,10,.86),rgba(3,13,10,.5) 45%,rgba(3,13,10,0) 66%),linear-gradient(0deg,rgba(6,20,15,.9),rgba(6,20,15,0) 30%)}
+.abre>:not(.cena):not(.veu):not(.pausa){position:relative}
+.topo{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:18px 0}
+.logo{display:inline-flex;align-items:center;gap:12px;min-height:48px;font:400 1.875rem/1 "League Gothic",sans-serif;letter-spacing:.01em;text-decoration:none}.logo svg{height:40px;width:24px}
+nav{display:flex;align-items:center;gap:30px}nav a{font-weight:600;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}nav a:hover{text-decoration:underline;text-underline-offset:6px}
+nav .marcar{border:1.5px solid var(--latao);padding:0 20px;border-radius:3px}nav .marcar:hover{background:var(--latao);color:#0a1a14;text-decoration:none}
+.txt{margin-block:auto 0;padding:48px 0 clamp(56px,8vh,96px);display:grid;gap:26px;justify-items:start}
+h1{font-size:clamp(4.25rem,12.2vw,10.5rem);max-width:6.2em}
+.sub{font-size:clamp(1.0625rem,1.5vw,1.25rem);max-width:36em}
+.listra{height:18px;background:repeating-linear-gradient(118deg,#c4231c 0 26px,#f2ede1 26px 44px,#12264d 44px 70px,#f2ede1 70px 88px);background-size:99.66px 100%;animation:gira 2.6s linear infinite}
+.parado .listra{animation-play-state:paused}
+@keyframes gira{to{background-position:99.66px 0}}
+.precos{padding:var(--sec) 0}
+.precos ul{margin-top:clamp(28px,4vw,56px)}
+.precos li{border-top:1.5px solid var(--linha)}.precos li:last-child{border-bottom:1.5px solid var(--linha)}
+.precos li button{position:relative;width:100%;display:grid;grid-template-columns:auto minmax(24px,1fr) auto;gap:4px 22px;align-items:baseline;padding:22px 0;border:0;background:none;text-align:left;transition:padding .5s var(--ease),color .3s}
+.precos .n,.precos .p{font:400 clamp(2.5rem,6.4vw,5.25rem)/.95 "League Gothic",sans-serif}
+.precos .p{color:var(--latao);font-variant-numeric:tabular-nums}
+.precos .fio{align-self:center;height:0;border-bottom:3px dotted #3d6153;transform-origin:left}
+.precos .d{grid-column:1/3;color:var(--suave)}.precos .t{color:var(--suave);text-align:right}
+@media(hover:hover){.precos li button:hover{padding-inline:28px;color:var(--latao)}.precos li button::before{content:"";position:absolute;inset:0 100% 0 0;z-index:-1;background:#0b2b20;transition:inset .5s var(--ease)}.precos li button:hover::before{inset:0}}
+.precos ul{position:relative;z-index:0}
+.obs{margin-top:22px;color:var(--suave);font-size:.9375rem}
+.bom{position:relative;display:grid;align-items:center;min-height:min(88vh,860px);overflow:hidden}
+.bom>.cena{position:absolute;inset:0;--foco-x:62%}
+.bom>.cena img{animation:passeia 18s ease-in-out infinite alternate;transform-origin:70% 40%}.parado .bom>.cena img{animation-play-state:paused}
+@keyframes passeia{from{transform:scale(1.01)}to{transform:scale(1.13) rotate(-1.2deg)}}
+.bom .larg{position:relative;display:flex;padding:64px 0}
+.papel{width:min(440px,100%);background:#f2ede1;color:#14201b;padding:clamp(28px,4vw,48px)}
+.papel h2{font-size:clamp(2.75rem,4.6vw,4rem)}
+.papel li{padding:14px 0;border-top:1.5px solid #cfc7b4}.papel li:last-child{padding-bottom:0}.papel ul{margin-top:24px}
+.anima .papel{clip-path:inset(0 0 100% 0);transition:clip-path 1s var(--ease)}.anima .viu .papel{clip-path:inset(0)}
+.marca-hora{--tinta:#14201b;--suave:#51625a;--linha:#c9d2ca;--borda:#7b8c83;--campo:#fff;--sel:#0c3527;--sel-t:#fff;--erro:#a81913;--foco:#0c3527;--acao:#c4231c;--acao-h:#a81913;--acao-t:#fff;background:#e6ebe4;color:var(--tinta);padding:var(--sec) 0}
+.marca-hora h2{margin-bottom:clamp(32px,5vw,64px)}
+.onde{padding:var(--sec) 0}.onde .larg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px clamp(32px,8vw,120px);align-items:start}
+.oferta{background:#0b2b20;padding:clamp(64px,9vw,120px) 0}
+.oferta .larg{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px clamp(32px,6vw,96px);align-items:end}
+.oferta p{font-size:1.125rem}.chama{margin-top:18px;font-weight:700;color:var(--latao)}
+@media(max-width:860px){
+.onde .larg,.oferta .larg{grid-template-columns:minmax(0,1fr)}
+nav a:nth-child(2){display:none}nav{gap:18px}
+}
+@media(max-width:640px){
+.abre{min-height:0}
+.abre>.cena{inset:0 0 auto;height:min(70svh,590px);--foco-x:77.2%}
+.veu{background:linear-gradient(0deg,#06140f 0,#06140f calc(100% - min(70svh,590px)),rgba(6,20,15,0) calc(100% - min(70svh,590px)*.48)),linear-gradient(180deg,rgba(3,13,10,.7),rgba(3,13,10,0) 150px)}
+.txt{padding:min(31svh,262px) 0 44px;gap:18px}
+.topo{padding:12px 0}.logo{font-size:1.625rem}
+h1{font-size:clamp(4rem,21.5vw,6rem);max-width:none}
+.pausa{top:min(24svh,200px);bottom:auto;right:auto;left:calc(var(--calha) - 8px)}
+.precos li button{padding:18px 0;gap:6px 14px}
+.bom{display:block;min-height:0}.bom>.cena{position:relative;inset:auto;height:78vw}.bom .larg{padding:0;width:100%}.papel{width:100%;padding:36px var(--calha) 44px}
+}
+@media(prefers-reduced-motion:reduce){.precos li button,.precos li button::before{transition:none}}

@@ -2,117 +2,128 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Site para salão de beleza com agendamento</title>
-<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="A cliente escolhe o serviço, a profissional e o horário, e o pedido chega pronto no WhatsApp. Demonstração.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#111111">
+<meta name="theme-color" content="#f6ab95">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="Site para salão de beleza com agendamento">
 <meta property="og:description" content="A cliente escolhe o serviço, a profissional e o horário, e o pedido chega pronto no WhatsApp. Demonstração.">
 <meta property="og:url" content="https://feramalho-ctr.github.io/sites-exemplo/salao/">
-<meta property="og:image" content="https://feramalho-ctr.github.io/sites-exemplo/salao/previa.jpg">
+<meta property="og:image" content="https://feramalho-ctr.github.io/sites-exemplo/salao/previa.jpg?v=4">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%235a1030'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23fff'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="../base.css">
-<style>
-@font-face{font-family:'Yeseva One';font-weight:400;font-display:swap;src:url(../fontes/yeseva-one-400.woff2) format('woff2')}
-@font-face{font-family:'Figtree';font-weight:400;font-display:swap;src:url(../fontes/figtree-400.woff2) format('woff2')}
-@font-face{font-family:'Figtree';font-weight:600;font-display:swap;src:url(../fontes/figtree-600.woff2) format('woff2')}
-@font-face{font-family:'Figtree';font-weight:700;font-display:swap;src:url(../fontes/figtree-700.woff2) format('woff2')}
-:root{--a:#ffb59e;--a-txt:#3d0b20;--ink:#3d0b20;--b:#5a1030;--b-txt:#ffe9e0;--btn:#5a1030;--btn-txt:#fff;--sel:#5a1030;--sel-txt:#fff;--linha:#efd3ca;--campo:#fff6f2;--borda:#96606f;--suave:#6e3f4f;--erro:#b01a3c;--foco:#5a1030;--tit:'Yeseva One';--txt:Figtree;--raio:24px}
-input{border-radius:16px}
-.hero{overflow:visible}
-#servicos{background:var(--b);color:var(--b-txt)}
-#lista{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,5vw,72px);margin-top:18px}
-#lista article{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 18px;padding:24px 0;border-top:1px solid #a4617a}
-#lista h3{font-size:25px;grid-area:1/1}#lista .preco{font:400 26px/1.1 'Yeseva One',serif;color:#ffb59e;grid-area:1/2;text-align:right}#lista p{color:#f3cfc7;grid-area:2/1}#lista .tempo{color:#f3cfc7;text-align:right;grid-area:2/2}
-#servicos .nota{color:#f3cfc7}
-@media(max-width:700px){#lista{grid-template-columns:minmax(0,1fr)}}
-</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%23530f1d'/%3E%3Cg transform='translate(5 5) scale(.69)' fill='none' stroke='%23ffc9b8' stroke-width='2.6' stroke-linejoin='round'%3E%3Cpath d='M16 21C11 15 11.500 7 16 2.500 20.500 7 21 15 16 21zM16 21C8.500 20 4 14.500 3.500 8c5 .8 8.800 3.300 10.200 7.500M16 21c7.500-1 12-6.500 12.500-13-5 .8-8.800 3.300-10.200 7.500M16 21v8.500'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preload" href="../fontes/gloock.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fontes/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/abertura.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="../base/nucleo.css?v=4">
+<link rel="stylesheet" href="estilo.css?v=4">
 </head>
 <body>
-<div class="aviso">Site de demonstração com dados de exemplo</div>
-<header class="topo"><div class="in">
-  <a class="marca" href="#inicio">Salão Açucena</a>
-  <nav><a href="#servicos">Serviços</a><a href="#onde">Onde fica</a></nav>
-</div></header>
+<a class="pular" href="#agendar">Ir para o agendamento</a>
 <main>
-<section class="hero" id="inicio"><div class="in">
-  <div class="txt">
-    <h1>O seu horário no salão, do jeito que você gosta</h1>
-    <p>Escolha o serviço, quem vai te atender e o melhor horário. A confirmação chega no WhatsApp, com um lembrete na véspera.</p>
-    <a class="btn" href="#agendar">Escolher horário</a>
+<section class="abre">
+  <p class="aviso" style="max-width:none">Site de demonstração com marca e dados fictícios</p>
+  <header class="topo larg"><a class="logo" href="#inicio"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M16 21C11 15 11.500 7 16 2.500 20.500 7 21 15 16 21z"/><path d="M16 21C8.500 20 4 14.500 3.500 8c5 .8 8.800 3.300 10.200 7.500M16 21c7.500-1 12-6.500 12.500-13-5 .8-8.800 3.300-10.200 7.500"/><path d="M16 21v8.500"/></g></svg>Salão Açucena</a><nav aria-label="Páginas"><a href="#cores">Cores</a><a href="#servicos">Serviços</a><a href="#onde">Onde fica</a><a class="marcar" href="#agendar">Marcar</a></nav></header>
+  <h1 class="larg" id="inicio">O seu horário no salão, do jeito que você gosta</h1>
+  <div class="cena "><img src="img/abertura.webp" alt="Mecha longa de cabelo cor de cereja ondulando sobre um fundo pêssego" fetchpriority=high><video data-src="img/abertura.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></div>
+  <div class="larg pe">
+    <p class="sub">Escolha o serviço, quem vai te atender e o melhor horário. A confirmação chega no WhatsApp, com um lembrete na véspera.</p>
+    <div class="livres"><p>Próximos horários livres</p><div data-livres></div></div>
   </div>
-  <div class="arte"><svg viewBox="0 0 520 430" role="img" aria-label="Mulher de olhos fechados com cabelo longo e ondulado preso por flores">
-  <defs><linearGradient id="cab" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a2342"/><stop offset="1" stop-color="#4a0c28"/></linearGradient><linearGradient id="pel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d99a78"/><stop offset="1" stop-color="#c07f5e"/></linearGradient></defs>
-  <circle cx="262" cy="214" r="196" fill="#ff9a7d"/>
-  <path d="M262 36c-96 0-150 66-150 150 0 60-46 70-46 130 0 46 30 62 20 114h352c-14-50 24-70 18-122-6-50-44-62-44-122 0-88-56-150-150-150z" fill="url(#cab)"/>
-  <path d="M150 430c-34-44 6-76-14-128-12-32-4-66 14-90M392 430c26-46-16-78 4-126 14-34 0-70-18-92M196 430c-12-30 4-52 0-84M346 430c10-32-10-54-4-86" fill="none" stroke="#b04a68" stroke-width="6" stroke-linecap="round"/>
-  <path d="M226 296h76v44c0 26 34 32 70 44 20 8 30 24 32 46H124c2-22 12-38 32-46 36-12 70-18 70-44z" fill="url(#pel)"/>
-  <path d="M226 304c20 24 52 26 76 4v20c-22 20-56 18-76-4z" fill="#a5674a"/>
-  <path d="M124 430c4-30 26-44 58-50 20 30 140 30 164 0 32 6 54 20 58 50z" fill="#fff3ec"/>
-  <path d="M178 186c0-58 36-92 86-92s86 34 86 92c0 70-38 126-86 126s-86-56-86-126z" fill="url(#pel)"/>
-  <path d="M174 206c-4-60 26-96 70-104 60 4 98 34 112 92 14-70-28-128-92-128S158 126 174 206z" fill="#6b1735"/>
-  <path d="M204 194c10 10 26 10 36 0M288 194c10 10 26 10 36 0" fill="none" stroke="#3d0b20" stroke-width="5" stroke-linecap="round"/><path d="M202 170c12-9 26-10 38-4M288 166c12-6 26-5 38 4" fill="none" stroke="#6b1735" stroke-width="5" stroke-linecap="round"/>
-  <path d="M264 196c-2 20-8 30-6 36 2 5 10 5 14 2" fill="none" stroke="#9a5a3e" stroke-width="4" stroke-linecap="round"/>
-  <path d="M238 262c10-8 18-8 26-3 8-5 16-5 26 3-8 14-18 18-26 18s-18-4-26-18z" fill="#b01a3c"/><path d="M238 262c18 5 34 5 52 0" stroke="#7d1230" stroke-width="3" fill="none"/>
-  <circle cx="212" cy="230" r="15" fill="#e8836b" opacity=".55"/><circle cx="316" cy="230" r="15" fill="#e8836b" opacity=".55"/>
-  <g id="flor"><g fill="#fff3ec"><ellipse cx="360" cy="96" rx="17" ry="25"/><ellipse cx="360" cy="150" rx="17" ry="25"/><ellipse cx="333" cy="123" rx="25" ry="17"/><ellipse cx="387" cy="123" rx="25" ry="17"/><ellipse cx="341" cy="104" rx="20" ry="16" transform="rotate(45 341 104)"/><ellipse cx="379" cy="104" rx="20" ry="16" transform="rotate(-45 379 104)"/><ellipse cx="341" cy="142" rx="20" ry="16" transform="rotate(-45 341 142)"/><ellipse cx="379" cy="142" rx="20" ry="16" transform="rotate(45 379 142)"/></g><circle cx="360" cy="123" r="14" fill="#ffc34d"/></g>
-  <g fill="#ffd9cb"><circle cx="410" cy="176" r="13"/><circle cx="426" cy="190" r="13"/><circle cx="406" cy="198" r="13"/><circle cx="390" cy="186" r="13"/></g><circle cx="408" cy="187" r="8" fill="#ffc34d"/>
-</svg>
-  <div class="notif" aria-hidden="true"><b>Salão Açucena <span>no WhatsApp</span></b>Tudo certo, Marina! Escova com a Lia, sábado às 10h30.</div></div>
+  <button class="pausa" type="button" aria-label="Pausar animação"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="p1" d="M7 4h4v16H7zM13 4h4v16h-4z"/><path class="p2" d="M7 4l13 8-13 8z"/></svg></button>
+</section>
+<section class="cores" id="cores"><div class="larg">
+  <div class="mecha">
+    <img data-tom="cereja" src="img/cor-cereja.webp" alt="Mecha de cabelo no tom escolhido" width="1200" height="750" loading="lazy" decoding="async" style="z-index:1">
+    <img data-tom="cobre" src="img/cor-cobre.webp" alt="" width="1200" height="750" loading="lazy" decoding="async">
+    <img data-tom="loiro" src="img/cor-loiro.webp" alt="" width="1200" height="750" loading="lazy" decoding="async">
+    <img data-tom="castanho" src="img/cor-castanho.webp" alt="" width="1200" height="750" loading="lazy" decoding="async">
+    <img data-tom="preto" src="img/cor-preto.webp" alt="" width="1200" height="750" loading="lazy" decoding="async">
+  </div>
+    <div class="fala"><h2>Que cor combina com você?</h2><p>Toque em uma mecha para ver o tom no cabelo. A cor final depende do seu fio, e a Rosa avalia com você antes de começar.</p></div>
+    <div class="cartela">
+      <p class="tom" role="status">Cereja</p>
+      <div role="group" aria-label="Tons"><button type="button" data-tom="cereja" data-nome="Cereja" aria-pressed="true" style="background-image:url(img/cor-cereja.webp)"><span class="oculto">Cereja</span></button><button type="button" data-tom="cobre" data-nome="Cobre" aria-pressed="false" style="background-image:url(img/cor-cobre.webp)"><span class="oculto">Cobre</span></button><button type="button" data-tom="loiro" data-nome="Loiro mel" aria-pressed="false" style="background-image:url(img/cor-loiro.webp)"><span class="oculto">Loiro mel</span></button><button type="button" data-tom="castanho" data-nome="Castanho" aria-pressed="false" style="background-image:url(img/cor-castanho.webp)"><span class="oculto">Castanho</span></button><button type="button" data-tom="preto" data-nome="Preto azulado" aria-pressed="false" style="background-image:url(img/cor-preto.webp)"><span class="oculto">Preto azulado</span></button></div>
+      <button class="bt leva" type="button" data-pede="serv=cor;escolha=rosa;tom=cereja">Marcar com este tom</button>
+    </div>
 </div></section>
-<section class="band" id="agendar"><div class="in">
+<section class="servicos" id="servicos"><div class="larg">
+  <h2>Serviços e preços</h2>
+  <ul>
+    <li><h3>Corte</h3><p class="d">Lavagem, corte e finalização.</p><p class="t">1 hora</p><p class="p">R$&nbsp;90</p><button type="button" data-pede="serv=corte">Marcar<span class="oculto"> corte</span></button></li>
+    <li><h3>Escova</h3><p class="d">Lisa ou modelada, com proteção térmica.</p><p class="t">45 min</p><p class="p">R$&nbsp;60</p><button type="button" data-pede="serv=escova">Marcar<span class="oculto"> escova</span></button></li>
+    <li><h3>Hidratação</h3><p class="d">Tratamento escolhido depois de ver o fio.</p><p class="t">1 hora</p><p class="p">R$&nbsp;110</p><button type="button" data-pede="serv=hidra">Marcar<span class="oculto"> hidratação</span></button></li>
+    <li><h3>Coloração de raiz</h3><p class="d">Retoque com escova inclusa.</p><p class="t">2 horas</p><p class="p">R$&nbsp;160</p><button type="button" data-pede="serv=cor">Marcar<span class="oculto"> coloração de raiz</span></button></li>
+  </ul>
+  <p class="obs">Preços de exemplo. No seu site entram os seus valores.</p>
+</div></section>
+<section class="marca-hora" id="agendar"><div class="larg">
   <h2>Reserve o seu horário</h2>
-  <div class="duo">
+  <div class="agenda">
     <form id="f" novalidate>
-      <div><label class="t" for="nome">Seu nome</label><input id="nome" maxlength="30" autocomplete="off" value="Marina" required aria-describedby="erro"><p class="erro" id="erro" role="alert"></p></div>
-      <fieldset><legend>O que você vai fazer?</legend><div class="op" data-k="serv"></div></fieldset>
-      <fieldset><legend>Com quem?</legend><div class="op" data-k="escolha" data-c="3"></div></fieldset>
-      <fieldset><legend>Dia</legend><div class="op" data-k="dia"></div></fieldset>
-      <fieldset><legend>Horário</legend><div class="op" data-k="hora"></div><p class="nota" id="trocou" role="status"></p></fieldset>
-      <div class="fim"><span class="total" id="total"></span><button class="btn" type="submit">Confirmar agendamento</button></div>
+      <div><label class="r" for="nome">Seu nome</label><input id="nome" maxlength="30" autocomplete="off" value="Marina" required aria-describedby="erro"><p class="erro" id="erro" role="alert"></p></div>
+      <fieldset><legend>O que você vai fazer?</legend><div class="ops linhas" data-ops="serv"></div></fieldset>
+      <fieldset><legend>Com quem?</legend><div class="ops blocos" data-ops="escolha"></div></fieldset>
+      <fieldset><legend>Dia</legend><div class="ops dias" data-ops="dia"></div></fieldset>
+      <fieldset><legend>Horário</legend><div class="ops horas" data-ops="hora"></div><p class="dica" id="trocou" role="status"></p></fieldset>
+      <div class="fecho"><p class="resumo" id="resumo"></p><button class="bt" type="submit">Confirmar pedido</button></div>
     </form>
-    <div>
-      <div class="fone"><header>Salão Açucena<small>Atendimento automático</small></header><div class="chat" id="chat" aria-live="off"></div></div>
-      <p class="nota">Conversa simulada: nada é enviado. A resposta e o lembrete automáticos são um serviço opcional.</p>
+    <div class="tel">
+      <div class="apar"><div class="telaz"><header><i><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M16 21C11 15 11.500 7 16 2.500 20.500 7 21 15 16 21z"/><path d="M16 21C8.500 20 4 14.500 3.500 8c5 .8 8.800 3.300 10.200 7.500M16 21c7.500-1 12-6.500 12.500-13-5 .8-8.800 3.300-10.200 7.500"/><path d="M16 21v8.500"/></g></svg></i><span><b>Salão Açucena</b><small>Atendimento automático</small></span></header><div class="chat" id="chat" aria-live="off"></div></div></div>
+      <p class="dica">Conversa simulada: nada é enviado. A resposta e o lembrete automáticos são um serviço opcional.</p>
     </div>
   </div>
 </div></section>
-<section class="band" id="servicos"><div class="in"><h2>Serviços e preços</h2><div id="lista"></div><p class="nota">Preços de exemplo. No seu site entram os seus valores.</p></div></section>
-<section class="band" id="onde"><div class="in par">
-  <div><h2>Horário e endereço</h2><dl><div><dt>Terça a sexta</dt><dd>9h às 19h</dd></div><div><dt>Sábado</dt><dd>8h às 17h</dd></div><div><dt>Domingo e segunda</dt><dd>Fechado</dd></div><div><dt>Endereço</dt><dd>Rua de exemplo, 100, Joinville</dd></div></dl></div>
-  <div><h2>Antes de vir</h2><ul><li>Para coloração, conte o que já passou no cabelo.</li><li>Traga uma foto do resultado que você imagina.</li><li>Para penteado de festa, marque também um teste.</li><li>Precisa remarcar? Responda ao lembrete.</li></ul></div>
+<section class="onde" id="onde"><div class="larg">
+  <div><h2>Venha nos ver</h2><dl class="horas-dl"><div data-dias="2 3 4 5"><dt>Terça a sexta</dt><dd>9h às 19h</dd></div><div data-dias="6"><dt>Sábado</dt><dd>8h às 17h</dd></div><div data-dias="0 1"><dt>Domingo e segunda</dt><dd>Fechado</dd></div><div><dt>Endereço</dt><dd>Rua de exemplo, 100, Joinville</dd></div></dl></div>
+  <div class="antes"><h2>Antes de vir</h2><ul><li>Para coloração, conte o que já passou no cabelo.</li><li>Traga uma foto do resultado que você imagina.</li><li>Para penteado de festa, marque também um teste.</li><li>Precisa remarcar? Responda ao lembrete.</li></ul></div>
 </div></section>
-
-<section class="band" id="quero"><div class="in">
+<section class="oferta"><div class="larg">
   <h2>Quer um site assim para o seu salão?</h2>
-  <p>Entram o seu nome, as suas cores, os seus serviços e os seus preços. O pedido chega pronto no seu WhatsApp. A resposta e o lembrete automáticos são um serviço opcional.</p>
-  <p><b>Para começar, responda à mensagem do Felipe no WhatsApp.</b></p>
+  <div><p>Entram o seu nome, as suas fotos, as suas cores, os seus serviços e os seus preços. O pedido do cliente chega pronto no seu WhatsApp. A resposta e o lembrete automáticos são um serviço opcional.</p>
+    <p class="chama">Para começar, responda à mensagem do Felipe no WhatsApp.</p></div>
 </div></section>
 </main>
-<footer><div class="in"><span>Salão Açucena é uma marca fictícia.</span><span>Demonstração feita por Felipe, da FR Tech, em Joinville.</span></div></footer>
+<footer class="rodape"><div class="larg"><span>Salão Açucena é uma marca fictícia. Imagens criadas em 3D.</span><span>Demonstração feita por Felipe, da FR Tech, em Joinville.</span></div></footer>
+<div class="fixo"><a class="bt" href="#agendar">Escolher horário</a></div>
 <script>
 window.SITE = {
   fecha: [0, 1], semana: ['09:00', '10:30', '13:30', '15:00', '16:00', '17:00'], sabado: ['08:00', '10:30', '13:00', '15:00'],
-  padrao: 'escova', semPreco: '',
-  servicos: [
-    { id: 'corte', nome: 'Corte', desc: 'Lavagem, corte e finalização', tempo: '1 hora', preco: 90 },
-    { id: 'escova', nome: 'Escova', desc: 'Lisa ou modelada, com proteção térmica', tempo: '45 min', preco: 60 },
-    { id: 'hidra', nome: 'Hidratação', desc: 'Tratamento escolhido depois de ver o fio', tempo: '1 hora', preco: 110 },
-    { id: 'cor', nome: 'Coloração de raiz', desc: 'Retoque com escova inclusa', tempo: '2 horas', preco: 160 }
+  campos: [
+    { k: 'serv', padrao: 'escova', valor: o => o.p, ops: [
+      { v: 'corte', t: 'Corte', s: '1 hora', p: 90 }, { v: 'escova', t: 'Escova', s: '45 min', p: 60 },
+      { v: 'hidra', t: 'Hidratação', s: '1 hora', p: 110 }, { v: 'cor', t: 'Coloração de raiz', s: '2 horas', p: 160 } ] },
+    { k: 'escolha', padrao: 'lia', ops: [{ v: 'lia', t: 'Lia', s: 'corte e escova' }, { v: 'rosa', t: 'Rosa', s: 'cor e química' }, { v: 'livre', t: 'Tanto faz', s: 'quem estiver livre' }] }
   ],
-  escolha: { padrao: 'lia', opcoes: [['lia', 'Lia', 'corte e escova'], ['rosa', 'Rosa', 'cor e química'], ['livre', 'Tanto faz', 'quem estiver livre']] },
+  preco: (s, op) => op('serv').p,
+  resumo: o => `${o.serv.t}${tom(o)}, ${o.quando}`,
   conversa: o => {
-    const com = o.escolha[0] === 'livre' ? 'com a profissional que estiver livre' : 'com a ' + o.escolha[1];
-    return { pedido: `Oi! Queria marcar ${o.serv.nome.toLowerCase()} ${com}, ${o.quando}. Meu nome é ${o.nome}.`, confirmacao: `Tudo certo, ${o.nome}! ${o.serv.nome} ${com}, ${o.quando}. O valor é ${o.valor}.`, lembrete: `Oi, ${o.nome}! Seu horário é amanhã às ${o.hora}. Responda 1 para confirmar ou 2 para remarcar.`, fim: 'Confirmado. Até amanhã!' };
+    const com = o.escolha.v === 'livre' ? 'com a profissional que estiver livre' : 'com a ' + o.escolha.t;
+    return { pedido: `Oi! Queria marcar ${o.serv.t.toLowerCase()}${tom(o)} ${com}, ${o.quando}. Meu nome é ${o.nome}.`, confirmacao: `Tudo certo, ${o.nome}! ${o.serv.t}${tom(o)} ${com}, ${o.quando}. O valor é ${o.valor}.`, lembrete: `Oi, ${o.nome}! Seu horário é amanhã às ${o.hora}. Responda 1 para confirmar ou 2 para remarcar.`, fim: 'Confirmado. Até amanhã!' };
   }
 };
+function tom(o) { return o.serv.v === 'cor' && o.extra && o.extra.tom ? ' no tom ' + o.extra.tom : ''; }
+window.SITE = window.SITE;
 </script>
-<script src="../base.js"></script>
+<script src="../base/nucleo.js?v=4"></script>
+<script>
+/* cartela de cores: a mecha escolhida entra por cima da anterior */
+(() => {
+  const palco = document.querySelector('.mecha'), nome = document.querySelector('.tom'), leva = document.querySelector('.leva'), bts = [...document.querySelectorAll('.cartela [data-tom]')];
+  let z = 1;
+  const escolhe = b => {
+    bts.forEach(x => x.setAttribute('aria-pressed', x === b));
+    const img = palco.querySelector(`[data-tom="${b.dataset.tom}"]`);
+    img.loading = 'eager'; img.style.zIndex = ++z; img.classList.remove('entra'); void img.offsetWidth; img.classList.add('entra');
+    nome.textContent = b.dataset.nome; leva.dataset.pede = 'serv=cor;escolha=rosa;tom=' + b.dataset.nome.toLowerCase();
+  };
+  bts.forEach(b => b.addEventListener('click', () => escolhe(b)));
+})();
+</script>
 </body>
 </html>

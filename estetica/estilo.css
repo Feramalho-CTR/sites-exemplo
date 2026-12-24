@@ -1,0 +1,72 @@
+@font-face{font-family:Marcellus;src:url(../fontes/marcellus.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Mulish;font-weight:200 1000;src:url(../fontes/mulish.woff2) format("woff2");font-display:swap}
+/* lilás da pétala e roxo do fundo da dobra */
+:root{color-scheme:only light;--roxo:#2b1150;--lilas:#d3bbf0;--fundo:#fff;--tinta:#2b1150;--suave:#604c80;--linha:#e2d6f1;--borda:#8470a3;--campo:#fff;
+--acao:#2b1150;--acao-h:#45207a;--acao-t:#fff;--sel:#2b1150;--sel-t:#fff;--foco:#2b1150;--erro:#a8203f;--raio-b:999px;--raio-c:22px;--tit:Marcellus;--txt:Mulish;
+--lv-b:#2b1150;--lv-f:rgba(255,255,255,.5);--lv-hf:#2b1150;--lv-ht:#fff;--aviso:#2b1150;--rod:#1a0833;--rod-t:#e6dbf5;--avatar:#d3bbf0;--avatar-t:#2b1150}
+h1,h2{line-height:1.04;letter-spacing:-.02em}
+h2{font-size:clamp(2.375rem,5vw,4.25rem)}
+.abre{position:relative;min-height:min(100svh,960px);display:flex;flex-direction:column;background:#d9c3f3;overflow:hidden}
+.abre>.cena{position:absolute;inset:0;--foco-x:62%}
+.veu{position:absolute;inset:0;background:linear-gradient(90deg,rgba(240,229,252,.86),rgba(238,226,251,.55) 40%,rgba(238,226,251,0) 62%)}
+.abre>:not(.cena):not(.veu):not(.pausa){position:relative}
+.topo{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 0}
+.logo{display:inline-flex;align-items:center;gap:8px;min-height:48px;font:400 1.5rem/1 Marcellus,serif;text-decoration:none}.logo svg{width:28px;height:28px}
+nav{display:flex;align-items:center;gap:32px}nav .marcar{background:var(--roxo);color:#fff;padding:0 22px}nav .marcar:hover{text-decoration:none;background:#45207a}nav a{font-weight:700;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.txt{margin-block:auto;padding:40px 0 72px;display:grid;gap:28px;justify-items:start}
+h1{font-size:clamp(3.25rem,7.6vw,7rem);max-width:6.6em}
+.sub{font-size:clamp(1.0625rem,1.45vw,1.1875rem);max-width:29em;font-weight:500}
+.cuidados{background:#f4edfc;padding:var(--sec) 0}
+.cuidados h2{margin-bottom:clamp(32px,4.5vw,64px)}
+.ritual{position:relative;aspect-ratio:2400/900;max-height:76vh;width:100%;overflow:hidden;background:#c9adf0}
+.ritual img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:50% 70%}
+.menu{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 clamp(20px,2.600vw,40px);width:100%;padding:0 clamp(20px,3vw,56px)}
+.cuidados .larg:has(.menu){width:100%}
+.menu li{display:flex;flex-direction:column;padding-top:32px}
+.menu button[data-i]{pointer-events:none;width:100%;display:flex;flex-direction:column;gap:8px;padding:0;border:0;background:none;text-align:left;flex:0 0 auto}
+.menu .n{font:400 clamp(1.5rem,2.200vw,2.125rem)/1.12 Marcellus,serif;text-wrap:balance}
+.menu .p{order:-1;font-weight:700;font-size:1.125rem}
+.menu .corpo{display:flex;flex-direction:column;align-items:flex-start;flex:1;margin-top:10px}
+.menu .corpo p{color:var(--suave)}
+.lk{min-height:48px;margin-top:18px;padding:0 24px;border:1.5px solid var(--roxo);border-radius:999px;background:none;font-weight:700;transition:background-color .2s,color .2s}
+@media(hover:hover){.lk:hover{background:var(--roxo);color:#fff}}
+.obs{margin-top:36px;padding-inline:clamp(20px,3vw,56px);font-size:.9375rem;color:var(--suave)}
+.visita{background:var(--roxo);color:#f0e6fb;--foco:#d3bbf0;padding:var(--sec) 0}
+.visita ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,56px) clamp(40px,9vw,140px);margin-top:clamp(36px,5vw,72px)}
+.visita li{font:400 clamp(1.375rem,2.3vw,2rem)/1.3 Marcellus,serif;text-wrap:balance}
+.visita li:nth-child(even){transform:translateY(clamp(0px,3vw,44px))}
+.marca-hora{padding:calc(var(--sec) + 20px) 0 var(--sec)}.marca-hora h2{margin-bottom:clamp(32px,5vw,64px)}
+.onde{background:#f4edfc;padding:var(--sec) 0}.onde .larg{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:28px clamp(32px,8vw,120px)}
+.oferta{background:var(--lilas);padding:clamp(72px,10vw,136px) 0;text-align:center}
+.oferta .larg{display:grid;justify-items:center;gap:22px}.oferta h2{max-width:12em}
+.oferta p{font-size:1.125rem}.chama{font-weight:800}
+@media(max-width:860px){
+.onde .larg{grid-template-columns:minmax(0,1fr)}
+nav a:nth-child(2){display:none}
+/* no celular a cena caminha até o objeto do cuidado tocado */
+.ritual{aspect-ratio:auto;max-height:none;height:92vw}
+.ritual img{inset:0 auto auto 0;width:262vw;height:104.8vw;object-fit:fill;transition:transform 1.3s var(--ease)}
+.ritual[data-i="0"] img{transform:translate(0vw,-6vw)}
+.ritual[data-i="1"] img{transform:translate(-55vw,-6vw)}
+.ritual[data-i="2"] img{transform:translate(-123vw,-6vw)}
+.ritual[data-i="3"] img{transform:translate(-162vw,-6vw)}
+.menu{grid-template-columns:minmax(0,1fr);padding:0 var(--calha)}
+.menu li{padding:0;border-bottom:1.5px solid #cdb9e6}
+.menu button[data-i]{pointer-events:auto;flex-direction:row;justify-content:space-between;align-items:center;gap:20px;min-height:72px}
+.menu .n{font-size:1.625rem}.menu .p{order:0;white-space:nowrap}
+.menu .corpo{display:block;margin:0;max-height:0;overflow:hidden;visibility:hidden;opacity:0;transition:max-height .5s var(--ease),opacity .4s,visibility .5s}
+.menu .on .corpo{max-height:220px;visibility:visible;opacity:1}
+.lk{margin:14px 0 24px}
+.obs{padding-inline:var(--calha)}
+}
+@media(max-width:640px){
+.abre{min-height:0}
+.abre>.cena{inset:0 0 auto;height:min(74svh,620px);--foco-x:70%}
+.veu{background:linear-gradient(180deg,rgba(240,229,252,.75),rgba(240,229,252,0) 130px),linear-gradient(0deg,#dcc8f4 0,#dcc8f4 calc(100% - min(74svh,620px)),rgba(220,200,244,0) calc(100% - min(74svh,620px)*.52))}
+.topo{padding:12px 0}.logo{font-size:1.25rem}nav{gap:18px;font-size:.9375rem}
+.txt{padding:min(34svh,290px) 0 40px;gap:16px}
+h1{font-size:clamp(3rem,14vw,4rem)}
+.abre .pausa{top:min(26svh,215px);bottom:auto;background:rgba(43,17,80,.45)}
+.visita ul{grid-template-columns:minmax(0,1fr)}.visita li:nth-child(even){transform:none}
+}
+@media(prefers-reduced-motion:reduce){.ritual img,.menu .corpo{transition:none}}
